@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T21:29:21.622Z",
+ "generatedAt": "2026-12-08T02:57:50.151Z",
  "holdings": [
   {
    "symbol": "RELIANCE",
@@ -8,11 +8,6 @@
    "cap": "Large",
    "screenerId": "2726",
    "prices": [
-    {
-     "d": "2026-08-07",
-     "c": 1334.8,
-     "v": 10724387
-    },
     {
      "d": "2026-08-10",
      "c": 1327.3,
@@ -417,6 +412,11 @@
      "d": "2026-12-04",
      "c": 1341.6,
      "v": 17115767
+    },
+    {
+     "d": "2026-12-07",
+     "c": 1339,
+     "v": 19209418
     }
    ]
   },
@@ -427,11 +427,6 @@
    "cap": "Large",
    "screenerId": "1298",
    "prices": [
-    {
-     "d": "2026-08-07",
-     "c": 731,
-     "v": 20910351
-    },
     {
      "d": "2026-08-10",
      "c": 731,
@@ -836,6 +831,11 @@
      "d": "2026-12-04",
      "c": 862.1,
      "v": 32192781
+    },
+    {
+     "d": "2026-12-07",
+     "c": 869,
+     "v": 17344143
     }
    ]
   },
@@ -846,11 +846,6 @@
    "cap": "Large",
    "screenerId": "1384",
    "prices": [
-    {
-     "d": "2026-08-07",
-     "c": 1421,
-     "v": 15775701
-    },
     {
      "d": "2026-08-10",
      "c": 1431.8,
@@ -1255,6 +1250,11 @@
      "d": "2026-12-04",
      "c": 1663,
      "v": 11822901
+    },
+    {
+     "d": "2026-12-07",
+     "c": 1652.2,
+     "v": 7958648
     }
    ]
   },
@@ -1265,11 +1265,6 @@
    "cap": "Large",
    "screenerId": "467",
    "prices": [
-    {
-     "d": "2026-08-07",
-     "c": 1959.9,
-     "v": 3108632
-    },
     {
      "d": "2026-08-10",
      "c": 1943,
@@ -1674,6 +1669,11 @@
      "d": "2026-12-04",
      "c": 2049,
      "v": 3558244
+    },
+    {
+     "d": "2026-12-07",
+     "c": 2055,
+     "v": 3921447
     }
    ]
   },
@@ -1684,11 +1684,6 @@
    "cap": "Large",
    "screenerId": "1489",
    "prices": [
-    {
-     "d": "2026-08-07",
-     "c": 1175.1,
-     "v": 8009221
-    },
     {
      "d": "2026-08-10",
      "c": 1183,
@@ -2093,6 +2088,11 @@
      "d": "2026-12-04",
      "c": 1171.3,
      "v": 10278864
+    },
+    {
+     "d": "2026-12-07",
+     "c": 1221.9,
+     "v": 15991944
     }
    ]
   },
@@ -2103,11 +2103,6 @@
    "cap": "Large",
    "screenerId": "1870",
    "prices": [
-    {
-     "d": "2026-08-07",
-     "c": 4056,
-     "v": 958140
-    },
     {
      "d": "2026-08-10",
      "c": 4080,
@@ -2512,6 +2507,11 @@
      "d": "2026-12-04",
      "c": 4110.7,
      "v": 987290
+    },
+    {
+     "d": "2026-12-07",
+     "c": 4150,
+     "v": 1075996
     }
    ]
   },
@@ -2522,11 +2522,6 @@
    "cap": "Large",
    "screenerId": "1552",
    "prices": [
-    {
-     "d": "2026-08-07",
-     "c": 286.1,
-     "v": 6566536
-    },
     {
      "d": "2026-08-10",
      "c": 282.65,
@@ -2931,6 +2926,11 @@
      "d": "2026-12-04",
      "c": 302.15,
      "v": 16560730
+    },
+    {
+     "d": "2026-12-07",
+     "c": 304.5,
+     "v": 6745252
     }
    ]
   },
@@ -2941,11 +2941,6 @@
    "cap": "Large",
    "screenerId": "3245",
    "prices": [
-    {
-     "d": "2026-08-07",
-     "c": 1945,
-     "v": 2877729
-    },
     {
      "d": "2026-08-10",
      "c": 1944.4,
@@ -3350,6 +3345,11 @@
      "d": "2026-12-04",
      "c": 1872.4,
      "v": 1670927
+    },
+    {
+     "d": "2026-12-07",
+     "c": 1915,
+     "v": 1810709
     }
    ]
   },
@@ -3360,11 +3360,6 @@
    "cap": "Large",
    "screenerId": "295",
    "prices": [
-    {
-     "d": "2026-08-07",
-     "c": 2735,
-     "v": 1089942
-    },
     {
      "d": "2026-08-10",
      "c": 2750,
@@ -3769,6 +3764,11 @@
      "d": "2026-12-04",
      "c": 2576.3,
      "v": 550780
+    },
+    {
+     "d": "2026-12-07",
+     "c": 2553,
+     "v": 317690
     }
    ]
   },
@@ -3779,11 +3779,6 @@
    "cap": "Large",
    "screenerId": "3373",
    "prices": [
-    {
-     "d": "2026-08-07",
-     "c": 187.55,
-     "v": 10596682
-    },
     {
      "d": "2026-08-10",
      "c": 190.24,
@@ -4188,6 +4183,11 @@
      "d": "2026-12-04",
      "c": 161.9,
      "v": 29350201
+    },
+    {
+     "d": "2026-12-07",
+     "c": 162.5,
+     "v": 24300751
     }
    ]
   },
@@ -4198,11 +4198,6 @@
    "cap": "Large",
    "screenerId": "56",
    "prices": [
-    {
-     "d": "2026-08-07",
-     "c": 3020,
-     "v": 906906
-    },
     {
      "d": "2026-08-10",
      "c": 3010,
@@ -4607,6 +4602,11 @@
      "d": "2026-12-04",
      "c": 2612.9,
      "v": 1442738
+    },
+    {
+     "d": "2026-12-07",
+     "c": 2613.9,
+     "v": 862535
     }
    ]
   },
@@ -4617,11 +4617,6 @@
    "cap": "Large",
    "screenerId": "3467",
    "prices": [
-    {
-     "d": "2026-08-07",
-     "c": 2997,
-     "v": 2645365
-    },
     {
      "d": "2026-08-10",
      "c": 3025,
@@ -5026,6 +5021,11 @@
      "d": "2026-12-04",
      "c": 3354.3,
      "v": 898121
+    },
+    {
+     "d": "2026-12-07",
+     "c": 3321.1,
+     "v": 601255
     }
    ]
   },
@@ -5036,11 +5036,6 @@
    "cap": "Large",
    "screenerId": "2478",
    "prices": [
-    {
-     "d": "2026-08-07",
-     "c": 1660,
-     "v": 1144261
-    },
     {
      "d": "2026-08-10",
      "c": 1685,
@@ -5445,6 +5440,11 @@
      "d": "2026-12-04",
      "c": 1556.4,
      "v": 634504
+    },
+    {
+     "d": "2026-12-07",
+     "c": 1552.9,
+     "v": 1270250
     }
    ]
   },
@@ -5455,11 +5455,6 @@
    "cap": "Mid",
    "screenerId": "567",
    "prices": [
-    {
-     "d": "2026-08-07",
-     "c": 1114.2,
-     "v": 681923
-    },
     {
      "d": "2026-08-10",
      "c": 1119,
@@ -5864,6 +5859,11 @@
      "d": "2026-12-04",
      "c": 1188,
      "v": 641506
+    },
+    {
+     "d": "2026-12-07",
+     "c": 1205,
+     "v": 1285054
     }
    ]
   },
@@ -5874,11 +5874,6 @@
    "cap": "Mid",
    "screenerId": "1274653",
    "prices": [
-    {
-     "d": "2026-08-07",
-     "c": 9218,
-     "v": 204394
-    },
     {
      "d": "2026-08-10",
      "c": 9275,
@@ -6283,6 +6278,11 @@
      "d": "2026-12-04",
      "c": 7349,
      "v": 484482
+    },
+    {
+     "d": "2026-12-07",
+     "c": 7309,
+     "v": 445739
     }
    ]
   },
@@ -6293,11 +6293,6 @@
    "cap": "Mid",
    "screenerId": "1274137",
    "prices": [
-    {
-     "d": "2026-08-07",
-     "c": 14200,
-     "v": 214207
-    },
     {
      "d": "2026-08-10",
      "c": 14115,
@@ -6702,6 +6697,11 @@
      "d": "2026-12-04",
      "c": 12785,
      "v": 664135
+    },
+    {
+     "d": "2026-12-07",
+     "c": 13477,
+     "v": 715304
     }
    ]
   },
@@ -6712,11 +6712,6 @@
    "cap": "Mid",
    "screenerId": "3305",
    "prices": [
-    {
-     "d": "2026-08-07",
-     "c": 48.15,
-     "v": 57644274
-    },
     {
      "d": "2026-08-10",
      "c": 47.5,
@@ -7121,6 +7116,11 @@
      "d": "2026-12-04",
      "c": 35.2,
      "v": 65924697
+    },
+    {
+     "d": "2026-12-07",
+     "c": 34.85,
+     "v": 38248437
     }
    ]
   },
@@ -7131,11 +7131,6 @@
    "cap": "Small",
    "screenerId": "1275358",
    "prices": [
-    {
-     "d": "2026-08-07",
-     "c": 3856.3,
-     "v": 864336
-    },
     {
      "d": "2026-08-10",
      "c": 3735.1,
@@ -7540,11 +7535,188 @@
      "d": "2026-12-04",
      "c": 2747,
      "v": 3666273
+    },
+    {
+     "d": "2026-12-07",
+     "c": 2723,
+     "v": 1033951
     }
    ]
   }
  ],
  "announcements": [
+  {
+   "id": "6b64c98b8666",
+   "symbol": "BHARTIARTL",
+   "company": "Bharti Airtel",
+   "title": "Shareholder Meeting / Postal Ballot-Scrutinizer\"s Report",
+   "summary": "Shareholders approve ESOP Scheme 2026 and related trust proposals via postal ballot, deemed approved December 5, 2026.",
+   "date": "2026-12-07T23:27:13+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=92c1de28-c8d4-4a63-a93d-f9d1e4b131ae.pdf",
+   "category": "postal_ballot",
+   "score": 10,
+   "tier": "routine",
+   "reason": "Postal ballot",
+   "classifiedBy": "rules",
+   "related": [
+    {
+     "title": "Shareholder Meeting / Postal Ballot-Outcome of Postal_Ballot",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=93ab3d7e-f4e6-45c3-a145-ed76ffdf3069.pdf"
+    }
+   ]
+  },
+  {
+   "id": "d62dd5f77496",
+   "symbol": "HDFCBANK",
+   "company": "HDFC Bank",
+   "title": "Announcement under Regulation 30 (LODR)-Change in Management",
+   "summary": "HDFC Bank senior management member Rakesh Singh resigns effective February 28, 2027, to pursue other interests.",
+   "date": "2026-12-07T23:23:06+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=23ca8487-b83b-415e-8d65-2d89771b9ba7.pdf",
+   "category": "management_change",
+   "score": 60,
+   "tier": "notable",
+   "reason": "Change at the top",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "28ed21914309",
+   "symbol": "DIXON",
+   "company": "Dixon Technologies",
+   "title": "Shareholder Meeting / Postal Ballot-Notice of Postal Ballot",
+   "summary": "Postal ballot: appoint Aruna Jayanthi independent director; Prithvi Vachani executive director for 5 years, remuneration up to ₹1 crore.",
+   "date": "2026-12-07T22:28:04+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e24f559f-30d0-47d9-8504-b7200192fbf1.pdf",
+   "category": "postal_ballot",
+   "score": 10,
+   "tier": "routine",
+   "reason": "Postal ballot",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "061610a7cfd2",
+   "symbol": "DIXON",
+   "company": "Dixon Technologies",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+   "summary": "Dixon Technologies to meet Matthews Asia and Balyasny AM on 7 Dec 2026; no UPSI shared.",
+   "date": "2026-12-07T19:01:16+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e706afa7-20b7-44e7-bd10-935b0df909a3.pdf",
+   "category": "investor_meetings",
+   "score": 15,
+   "tier": "routine",
+   "reason": "Investor meeting / deck",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "50fc3706e88d",
+   "symbol": "BHARTIARTL",
+   "company": "Bharti Airtel",
+   "title": "Update On Conversion Of Partly Paid-Up Equity Shares Into Fully Paid-Up Equity Shares, Upon Receipt Of First And Final Call.",
+   "summary": "Bharti Airtel converts 191,481 partly paid shares to fully paid after receiving ₹81.73 million First and Final Call.",
+   "date": "2026-12-07T17:41:00+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f2c4e955-6cb3-40ae-b610-4ca06115ec21.pdf",
+   "category": "press_release",
+   "score": 30,
+   "tier": "routine",
+   "classifiedBy": "llm",
+   "reason": "Rules unsure; model offline — unranked"
+  },
+  {
+   "id": "67d080fbd750",
+   "symbol": "POLYCAB",
+   "company": "Polycab India",
+   "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
+   "summary": "Investor meets: Citadel on Dec 10 and Carlenian Capital on Dec 11, 2026.",
+   "date": "2026-12-07T16:51:34+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9822c397-8264-45f8-b422-102511759447.pdf",
+   "category": "investor_meetings",
+   "score": 0,
+   "tier": "routine",
+   "reason": "Investor meeting / deck · only a notice of a future event",
+   "classifiedBy": "rules",
+   "related": [
+    {
+     "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e4e93bb2-196f-45ab-843d-118787ff7080.pdf"
+    }
+   ]
+  },
+  {
+   "id": "c6c3a41acae2",
+   "symbol": "TRENT",
+   "company": "Trent",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "summary": "Trent to hold one-to-one analyst meeting with Aditya Birla Capital on 18 Dec 2026.",
+   "date": "2026-12-07T16:09:07+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f18c0552-e056-4c67-9999-8612ef60bb08.pdf",
+   "category": "investor_meetings",
+   "score": 0,
+   "tier": "routine",
+   "reason": "Investor meeting / deck · only a notice of a future event",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "8fce25db979d",
+   "symbol": "ZYDUSLIFE",
+   "company": "Zydus Lifesciences",
+   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "summary": "Zydus acquires worldwide rights to Richter's romiplostim biosimilar RGB-17; financial terms undisclosed.",
+   "date": "2026-12-07T12:00:47+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9f9bf393-a41d-459a-8ce4-01dde2351084.pdf",
+   "category": "press_release",
+   "score": 30,
+   "tier": "routine",
+   "classifiedBy": "llm",
+   "reason": "Rules unsure; model offline — unranked",
+   "related": [
+    {
+     "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1d6c47a9-1f10-42bd-9f2a-76b4dfa4639b.pdf"
+    }
+   ]
+  },
+  {
+   "id": "905127a16d3f",
+   "symbol": "ADANIENT",
+   "company": "Adani Enterprises",
+   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "summary": "Adani Enterprises launches 4th public NCD issue of ₹1,000 crore on Dec 9, 2026, yielding up to 9.25%.",
+   "date": "2026-12-07T08:51:11+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=911c37c3-e9cc-44fc-a556-01730b262654.pdf",
+   "category": "press_release",
+   "score": 30,
+   "tier": "routine",
+   "classifiedBy": "llm",
+   "reason": "Rules unsure; model offline — unranked"
+  },
+  {
+   "id": "d2ee06a2a92e",
+   "symbol": "ASIANPAINT",
+   "company": "Asian Paints",
+   "title": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement",
+   "summary": "Asian Paints step-down subsidiary Nova amalgamated into Harind effective 5 Dec 2026; no material impact.",
+   "date": "2026-12-05T19:10:14+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a63f741d-85b6-44fe-8485-8d5d3ca73316.pdf",
+   "category": "mna",
+   "score": 75,
+   "tier": "critical",
+   "reason": "M&A / corporate restructuring",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "9c8804d654ff",
+   "symbol": "KAYNES",
+   "company": "Kaynes Technology",
+   "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
+   "summary": "India Ratings affirmed and withdrew Kaynes' IND A-/Stable and IND A1 bank loan ratings on Dec 4, 2026.",
+   "date": "2026-12-05T15:19:54+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=647d1952-6ec5-40af-afca-8c2c28d51912.pdf",
+   "category": "credit_rating",
+   "score": 35,
+   "tier": "notable",
+   "reason": "Credit rating action",
+   "classifiedBy": "rules"
+  },
   {
    "id": "5270248730e8",
    "symbol": "DIXON",
@@ -7578,20 +7750,6 @@
    "tier": "routine",
    "reason": "Routine compliance paperwork",
    "classifiedBy": "rules"
-  },
-  {
-   "id": "7b3cc27e2ead",
-   "symbol": "ZYDUSLIFE",
-   "company": "Zydus Lifesciences",
-   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
-   "summary": "USFDA inspection at Zydus' Ahmedabad SEZ transdermal plant concludes with nil observations (Nov 30-Dec 4, 2026).",
-   "date": "2026-12-04T16:06:04+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1d6c47a9-1f10-42bd-9f2a-76b4dfa4639b.pdf",
-   "category": "press_release",
-   "score": 30,
-   "tier": "routine",
-   "classifiedBy": "llm",
-   "reason": "Rules unsure; model offline — unranked"
   },
   {
    "id": "2eaaa03e05df",
@@ -7813,13 +7971,7 @@
    "score": 45,
    "tier": "notable",
    "reason": "Change at the top · board seat, non-executive",
-   "classifiedBy": "rules",
-   "related": [
-    {
-     "title": "Announcement under Regulation 30 (LODR)-Change in Directorate",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c9d5d46c-2c32-4014-9c94-5efbb70e808e.pdf"
-    }
-   ]
+   "classifiedBy": "rules"
   },
   {
    "id": "cde1cca08ad2",
@@ -8114,10 +8266,6 @@
    "classifiedBy": "rules",
    "related": [
     {
-     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=52ed09c6-75e8-4cfb-a12f-8e9aa7dcaded.pdf"
-    },
-    {
      "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=65da902c-a983-4348-82f8-5aa6299ed755.pdf"
     }
@@ -8233,13 +8381,7 @@
    "score": 0,
    "tier": "routine",
    "reason": "Investor meeting / deck · only a notice of a future event",
-   "classifiedBy": "rules",
-   "related": [
-    {
-     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=29a62fe4-3921-46e1-a81e-5d9129f76c94.pdf"
-    }
-   ]
+   "classifiedBy": "rules"
   },
   {
    "id": "41ef419a7a43",
@@ -9410,356 +9552,6 @@
    "tier": "critical",
    "reason": "M&A / corporate restructuring",
    "classifiedBy": "rules"
-  },
-  {
-   "id": "a58708d38139",
-   "symbol": "TATASTEEL",
-   "company": "Tata Steel",
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-   "summary": "Tata Steel released 2QFY27 earnings discussion recording on November 7, 2026.",
-   "date": "2026-11-07T16:53:51+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=91ad2b2d-8248-4140-aefc-c17da68fc452.pdf",
-   "category": "investor_meetings",
-   "score": 15,
-   "tier": "routine",
-   "reason": "Investor meeting / deck",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "34a7f04e84a7",
-   "symbol": "TATASTEEL",
-   "company": "Tata Steel",
-   "title": "Announcement under Regulation 30 (LODR)-Acquisition",
-   "summary": "Tata Steel increased CPDPL stake to 57.5% by converting 25,10,830 OCRPS into 38,222 shares on Nov 7, 2026.",
-   "date": "2026-11-07T15:44:55+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2630fae6-20d8-4b7f-86fe-81c5b1a22a94.pdf",
-   "category": "mna",
-   "score": 75,
-   "tier": "critical",
-   "reason": "M&A / corporate restructuring",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "3b2557f02ac3",
-   "symbol": "ZYDUSLIFE",
-   "company": "Zydus Lifesciences",
-   "title": "Announcement under Regulation 30 (LODR)-Earnings Call Transcript",
-   "summary": "Transcript of the post results earnings call held on November 4, 2026.",
-   "date": "2026-11-07T15:23:30+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0673a358-a878-4882-ae44-84cb3358631b.pdf",
-   "category": "earnings_call",
-   "score": 20,
-   "tier": "routine",
-   "reason": "Earnings-call logistics",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "1ce7d68fa0e6",
-   "symbol": "TATASTEEL",
-   "company": "Tata Steel",
-   "title": "Outcome Of Board Meeting",
-   "summary": "Tata Steel approved Q2/H1 FY27 results; Noel Tata retires November 11, 2026; auditors issued qualified opinion.",
-   "date": "2026-11-07T13:38:30+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c12dc530-62e0-44b2-863c-bd10307275ee.pdf",
-   "category": "results",
-   "score": 85,
-   "tier": "critical",
-   "reason": "Results approved at board meeting",
-   "classifiedBy": "rules",
-   "enrichment": {
-    "kind": "results",
-    "quarter": "Sep 2026",
-    "basis": "consolidated",
-    "unit": "₹ Cr",
-    "revenue": {
-     "current": 65436,
-     "prevQ": 60794,
-     "yearAgoQ": 58689
-    },
-    "ebitda": {
-     "current": 10533,
-     "prevQ": 9264,
-     "yearAgoQ": 8897
-    },
-    "pbt": {
-     "current": 5455,
-     "prevQ": 3838,
-     "yearAgoQ": 4222
-    },
-    "pat": {
-     "current": 3700,
-     "prevQ": 2385,
-     "yearAgoQ": 3183
-    },
-    "isBank": false,
-    "source": "screener"
-   }
-  },
-  {
-   "id": "6a3795f3debd",
-   "symbol": "TATASTEEL",
-   "company": "Tata Steel",
-   "title": "Announcement under Regulation 30 (LODR)-Retirement",
-   "summary": "Tata Steel approved H1 FY27 results; Noel Tata retires as Vice Chairman on November 11, 2026.",
-   "date": "2026-11-07T13:35:49+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=22765a70-fd05-4bea-85bb-001eca66c2c1.pdf",
-   "category": "management_change",
-   "score": 85,
-   "tier": "critical",
-   "reason": "Change at the top · CXO-level",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "7c7c77d0f97b",
-   "symbol": "HDFCBANK",
-   "company": "HDFC Bank",
-   "title": "Shareholder Meeting / Postal Ballot-Outcome of Postal_Ballot",
-   "summary": "Shareholders approved Anup Bagchi as Director and MD & CEO on November 6, 2026.",
-   "date": "2026-11-06T22:28:09+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0926e958-96d9-4537-ae2b-188dfe3eb1d1.pdf",
-   "category": "postal_ballot",
-   "score": 10,
-   "tier": "routine",
-   "reason": "Postal ballot",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "f6ef71caef05",
-   "symbol": "ASIANPAINT",
-   "company": "Asian Paints",
-   "title": "Announcement under Regulation 30 (LODR)-Change in Directorate",
-   "summary": "Shareholders approved Leo Puri as independent director; he becomes chairman from 23 January 2027.",
-   "date": "2026-11-06T21:58:36+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c6c189db-e010-4c6e-a997-b50d6d33767a.pdf",
-   "category": "management_change",
-   "score": 70,
-   "tier": "critical",
-   "reason": "Change at the top · CXO-level · board seat, non-executive",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "5c6d1b95ef01",
-   "symbol": "RELIANCE",
-   "company": "Reliance Industries",
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "summary": "Reliance executives will attend a one-on-one CLSA India Forum meeting in Mumbai on November 16, 2026.",
-   "date": "2026-11-06T19:17:12+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=bab324f6-6fab-42fc-8b79-a3881f4fb7c7.pdf",
-   "category": "investor_meetings",
-   "score": 0,
-   "tier": "routine",
-   "reason": "Investor meeting / deck · only a notice of a future event",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "7ae7f956709e",
-   "symbol": "ZYDUSLIFE",
-   "company": "Zydus Lifesciences",
-   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
-   "summary": "Zydus Therapeutics reports Phase 2b saroglitazar data: 39.1% and 32.4% response vs 13.7% placebo.",
-   "date": "2026-11-06T18:57:40+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cf91ac09-61d8-4fc8-bdc3-7ada709bf993.pdf",
-   "category": "press_release",
-   "score": 30,
-   "tier": "routine",
-   "classifiedBy": "llm",
-   "reason": "Rules unsure; model offline — unranked"
-  },
-  {
-   "id": "e115e4f6951a",
-   "symbol": "BHARTIARTL",
-   "company": "Bharti Airtel",
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-   "summary": "Bharti Airtel uploaded audio/video recording of its November 6, 2026 Q2 earnings call.",
-   "date": "2026-11-06T16:11:17+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c0ebd50a-d1d2-4c02-8be7-cf5e771bb8ff.pdf",
-   "category": "investor_meetings",
-   "score": 15,
-   "tier": "routine",
-   "reason": "Investor meeting / deck",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "add33c0518f7",
-   "symbol": "LT",
-   "company": "Larsen & Toubro",
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "summary": "L&T to attend Goldman Sachs, CITIC CLSA and JM Financial investor meetings in Mumbai on Nov 12, 16 and 17, 2026.",
-   "date": "2026-11-06T15:33:17+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9e23e65f-ffbd-4e61-be8c-a57227966831.pdf",
-   "category": "investor_meetings",
-   "score": 0,
-   "tier": "routine",
-   "reason": "Investor meeting / deck · only a notice of a future event",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "d4173faf6356",
-   "symbol": "BHARTIARTL",
-   "company": "Bharti Airtel",
-   "title": "Disclosure Under Regulation 30 Of SEBI (LODR), Regulations, 2015",
-   "summary": "DoT levied penalties of Rs.1.60 lakh and Rs.1.02 lakh for subscriber verification lapses.",
-   "date": "2026-11-06T14:50:54+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=82e352f2-9e9d-4073-af20-2f36da07dd99.pdf",
-   "category": "litigation",
-   "score": 25,
-   "tier": "routine",
-   "reason": "Legal / regulatory action · immaterial: ₹1.6 lakh vs ₹13,11,948 Cr market cap",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "830ca3102f72",
-   "symbol": "BHARTIARTL",
-   "company": "Bharti Airtel",
-   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-   "summary": "Publication of Newspaper Advertisements w.r.t Audited Financial Results for the second quarter (Q2) and six months ended September 30, 2026",
-   "date": "2026-11-06T13:05:50+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=74915aaa-1875-4cc4-af7c-1684eabee116.pdf",
-   "category": "unclassified",
-   "score": 5,
-   "tier": "routine",
-   "reason": "Routine compliance paperwork",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "0499cc3dbf54",
-   "symbol": "TRENT",
-   "company": "Trent",
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "summary": "Trent scheduled a Goldman Sachs investor conference on 11 November 2026.",
-   "date": "2026-11-06T10:35:13+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=11b1a994-4cb5-4dc8-98ea-73923446674c.pdf",
-   "category": "investor_meetings",
-   "score": 0,
-   "tier": "routine",
-   "reason": "Investor meeting / deck · only a notice of a future event",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "77b0edf9f2c9",
-   "symbol": "BHARTIARTL",
-   "company": "Bharti Airtel",
-   "title": "Statement Of Nil Deviation(S)/ Variation(S) In The Utilization Of First And Final Call Proceeds For The Quarter Ended September 30, 2026.",
-   "summary": "Bharti Airtel filed Q2 FY27 monitoring report; no deviation in ₹15,714.47 crore rights call proceeds.",
-   "date": "2026-11-05T19:30:40+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=55c20e61-aebc-4717-b79a-065bec64e10b.pdf",
-   "category": "press_release",
-   "score": 30,
-   "tier": "routine",
-   "classifiedBy": "llm",
-   "reason": "Rules unsure; model offline — unranked"
-  },
-  {
-   "id": "0149aa6568f2",
-   "symbol": "BHARTIARTL",
-   "company": "Bharti Airtel",
-   "title": "Announcement under Regulation 30 (LODR)-Monitoring Agency Report",
-   "summary": "Axis Bank reports nil deviation in Bharti Airtel rights issue proceeds for quarter ended September 30, 2026.",
-   "date": "2026-11-05T19:27:45+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c260f50a-c5cb-45e9-a568-a0732046d11b.pdf",
-   "category": "unclassified",
-   "score": 5,
-   "tier": "routine",
-   "reason": "Routine compliance paperwork",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "10b405daec72",
-   "symbol": "DIXON",
-   "company": "Dixon Technologies",
-   "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
-   "summary": "Company has allotted 37,750 equity shares under DIXON ESOP 2020 on 05th November 2026.",
-   "date": "2026-11-05T17:19:14+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=bdab8a75-541a-4c8e-bd67-a4c1e81d0a22.pdf",
-   "category": "unclassified",
-   "score": 8,
-   "tier": "routine",
-   "reason": "ESOP allotment — routine dilution, tiny",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "8fa681809168",
-   "symbol": "DIXON",
-   "company": "Dixon Technologies",
-   "title": "Announcement under Regulation 30 (LODR)-Earnings Call Transcript",
-   "summary": "Announcement under Regulation 30 of SEBI LODR- Transcript of the Q2 FY 27 Earnings Conference Call held on 30th October, 2026",
-   "date": "2026-11-05T16:36:05+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=995a3a71-4a1e-4c1f-a29a-6c6747e4ca10.pdf",
-   "category": "earnings_call",
-   "score": 20,
-   "tier": "routine",
-   "reason": "Earnings-call logistics",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "f4e6fbd0e964",
-   "symbol": "BHARTIARTL",
-   "company": "Bharti Airtel",
-   "title": "Quarterly Report W.R.T. Financial Results For The Second Quarter And Six Months Ended September 30, 2026",
-   "summary": "Bharti Airtel reported Q2 FY26 revenue of Rs 608,775 million, net income Rs 88,875 million.",
-   "date": "2026-11-05T16:25:57+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5f677c46-d64d-4c66-9851-541120179fe4.pdf",
-   "category": "results",
-   "score": 90,
-   "tier": "critical",
-   "reason": "Quarterly results filed",
-   "classifiedBy": "rules",
-   "enrichment": {
-    "kind": "results",
-    "quarter": "Sep 2026",
-    "basis": "consolidated",
-    "unit": "₹ Cr",
-    "revenue": {
-     "current": 60878,
-     "prevQ": 58539,
-     "yearAgoQ": 52145
-    },
-    "ebitda": {
-     "current": 34946,
-     "prevQ": 33303,
-     "yearAgoQ": 29561
-    },
-    "pbt": {
-     "current": 15428,
-     "prevQ": 13773,
-     "yearAgoQ": 12322
-    },
-    "pat": {
-     "current": 10710,
-     "prevQ": 10012,
-     "yearAgoQ": 8651
-    },
-    "isBank": false,
-    "source": "screener"
-   }
-  },
-  {
-   "id": "8cbc7deeb0f5",
-   "symbol": "ZYDUSLIFE",
-   "company": "Zydus Lifesciences",
-   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-   "summary": "Newspaper cutting with regard to publication of unaudited financial results for the quarter / half year ended on September 30, 2026 in Financial Express on …",
-   "date": "2026-11-05T12:12:46+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c08577c9-0565-42a5-9ff9-ca97094b54a7.pdf",
-   "category": "unclassified",
-   "score": 5,
-   "tier": "routine",
-   "reason": "Routine compliance paperwork",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "d3d1131fd31f",
-   "symbol": "ICICIBANK",
-   "company": "ICICI Bank",
-   "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
-   "summary": "Allotment of 36,937 equity shares at FV Rs.2 each on November 5, 2026 under ICICI Bank Employees Stock Unit Scheme - 2022",
-   "date": "2026-11-05T11:17:32+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1bef81c5-3757-44f3-a2c9-8abc7629ebe6.pdf",
-   "category": "unclassified",
-   "score": 8,
-   "tier": "routine",
-   "reason": "ESOP allotment — routine dilution, tiny",
-   "classifiedBy": "rules"
   }
  ],
  "cost": [
@@ -9859,8 +9651,8 @@
   }
  ],
  "stats": {
-  "total": 23,
-  "byRules": 20,
-  "byLlm": 3
+  "total": 29,
+  "byRules": 24,
+  "byLlm": 5
  }
 }
