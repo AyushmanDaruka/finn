@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T02:57:50.151Z",
+ "generatedAt": "2026-12-09T00:03:48.780Z",
  "holdings": [
   {
    "symbol": "RELIANCE",
@@ -8,11 +8,6 @@
    "cap": "Large",
    "screenerId": "2726",
    "prices": [
-    {
-     "d": "2026-08-10",
-     "c": 1327.3,
-     "v": 8448489
-    },
     {
      "d": "2026-08-11",
      "c": 1323.9,
@@ -417,6 +412,11 @@
      "d": "2026-12-07",
      "c": 1339,
      "v": 19209418
+    },
+    {
+     "d": "2026-12-08",
+     "c": 1327.1,
+     "v": 24118973
     }
    ]
   },
@@ -427,11 +427,6 @@
    "cap": "Large",
    "screenerId": "1298",
    "prices": [
-    {
-     "d": "2026-08-10",
-     "c": 731,
-     "v": 30066821
-    },
     {
      "d": "2026-08-11",
      "c": 729,
@@ -836,6 +831,11 @@
      "d": "2026-12-07",
      "c": 869,
      "v": 17344143
+    },
+    {
+     "d": "2026-12-08",
+     "c": 870.9,
+     "v": 33141850
     }
    ]
   },
@@ -846,11 +846,6 @@
    "cap": "Large",
    "screenerId": "1384",
    "prices": [
-    {
-     "d": "2026-08-10",
-     "c": 1431.8,
-     "v": 13446707
-    },
     {
      "d": "2026-08-11",
      "c": 1429.6,
@@ -1255,6 +1250,11 @@
      "d": "2026-12-07",
      "c": 1652.2,
      "v": 7958648
+    },
+    {
+     "d": "2026-12-08",
+     "c": 1666.5,
+     "v": 16660775
     }
    ]
   },
@@ -1265,11 +1265,6 @@
    "cap": "Large",
    "screenerId": "467",
    "prices": [
-    {
-     "d": "2026-08-10",
-     "c": 1943,
-     "v": 3714455
-    },
     {
      "d": "2026-08-11",
      "c": 1915.2,
@@ -1674,6 +1669,11 @@
      "d": "2026-12-07",
      "c": 2055,
      "v": 3921447
+    },
+    {
+     "d": "2026-12-08",
+     "c": 2033.8,
+     "v": 6543419
     }
    ]
   },
@@ -1684,11 +1684,6 @@
    "cap": "Large",
    "screenerId": "1489",
    "prices": [
-    {
-     "d": "2026-08-10",
-     "c": 1183,
-     "v": 9720573
-    },
     {
      "d": "2026-08-11",
      "c": 1190.7,
@@ -2093,6 +2088,11 @@
      "d": "2026-12-07",
      "c": 1221.9,
      "v": 15991944
+    },
+    {
+     "d": "2026-12-08",
+     "c": 1228.9,
+     "v": 22985039
     }
    ]
   },
@@ -2103,11 +2103,6 @@
    "cap": "Large",
    "screenerId": "1870",
    "prices": [
-    {
-     "d": "2026-08-10",
-     "c": 4080,
-     "v": 1133202
-    },
     {
      "d": "2026-08-11",
      "c": 4037.4,
@@ -2512,6 +2507,11 @@
      "d": "2026-12-07",
      "c": 4150,
      "v": 1075996
+    },
+    {
+     "d": "2026-12-08",
+     "c": 4160,
+     "v": 2390978
     }
    ]
   },
@@ -2522,11 +2522,6 @@
    "cap": "Large",
    "screenerId": "1552",
    "prices": [
-    {
-     "d": "2026-08-10",
-     "c": 282.65,
-     "v": 9791805
-    },
     {
      "d": "2026-08-11",
      "c": 279,
@@ -2931,6 +2926,11 @@
      "d": "2026-12-07",
      "c": 304.5,
      "v": 6745252
+    },
+    {
+     "d": "2026-12-08",
+     "c": 301.8,
+     "v": 9479175
     }
    ]
   },
@@ -2941,11 +2941,6 @@
    "cap": "Large",
    "screenerId": "3245",
    "prices": [
-    {
-     "d": "2026-08-10",
-     "c": 1944.4,
-     "v": 2307160
-    },
     {
      "d": "2026-08-11",
      "c": 1942,
@@ -3350,6 +3345,11 @@
      "d": "2026-12-07",
      "c": 1915,
      "v": 1810709
+    },
+    {
+     "d": "2026-12-08",
+     "c": 1920,
+     "v": 1749192
     }
    ]
   },
@@ -3360,11 +3360,6 @@
    "cap": "Large",
    "screenerId": "295",
    "prices": [
-    {
-     "d": "2026-08-10",
-     "c": 2750,
-     "v": 997870
-    },
     {
      "d": "2026-08-11",
      "c": 2735.5,
@@ -3769,6 +3764,11 @@
      "d": "2026-12-07",
      "c": 2553,
      "v": 317690
+    },
+    {
+     "d": "2026-12-08",
+     "c": 2599.6,
+     "v": 1291654
     }
    ]
   },
@@ -3779,11 +3779,6 @@
    "cap": "Large",
    "screenerId": "3373",
    "prices": [
-    {
-     "d": "2026-08-10",
-     "c": 190.24,
-     "v": 35883586
-    },
     {
      "d": "2026-08-11",
      "c": 188.25,
@@ -4188,6 +4183,11 @@
      "d": "2026-12-07",
      "c": 162.5,
      "v": 24300751
+    },
+    {
+     "d": "2026-12-08",
+     "c": 165.6,
+     "v": 37540601
     }
    ]
   },
@@ -4198,11 +4198,6 @@
    "cap": "Large",
    "screenerId": "56",
    "prices": [
-    {
-     "d": "2026-08-10",
-     "c": 3010,
-     "v": 859026
-    },
     {
      "d": "2026-08-11",
      "c": 2995.5,
@@ -4607,6 +4602,11 @@
      "d": "2026-12-07",
      "c": 2613.9,
      "v": 862535
+    },
+    {
+     "d": "2026-12-08",
+     "c": 2566.8,
+     "v": 2399309
     }
    ]
   },
@@ -4617,11 +4617,6 @@
    "cap": "Large",
    "screenerId": "3467",
    "prices": [
-    {
-     "d": "2026-08-10",
-     "c": 3025,
-     "v": 1058508
-    },
     {
      "d": "2026-08-11",
      "c": 3000,
@@ -5026,6 +5021,11 @@
      "d": "2026-12-07",
      "c": 3321.1,
      "v": 601255
+    },
+    {
+     "d": "2026-12-08",
+     "c": 3302,
+     "v": 732670
     }
    ]
   },
@@ -5036,11 +5036,6 @@
    "cap": "Large",
    "screenerId": "2478",
    "prices": [
-    {
-     "d": "2026-08-10",
-     "c": 1685,
-     "v": 997178
-    },
     {
      "d": "2026-08-11",
      "c": 1685.8,
@@ -5445,6 +5440,11 @@
      "d": "2026-12-07",
      "c": 1552.9,
      "v": 1270250
+    },
+    {
+     "d": "2026-12-08",
+     "c": 1571.5,
+     "v": 845228
     }
    ]
   },
@@ -5455,11 +5455,6 @@
    "cap": "Mid",
    "screenerId": "567",
    "prices": [
-    {
-     "d": "2026-08-10",
-     "c": 1119,
-     "v": 984632
-    },
     {
      "d": "2026-08-11",
      "c": 1191,
@@ -5864,6 +5859,11 @@
      "d": "2026-12-07",
      "c": 1205,
      "v": 1285054
+    },
+    {
+     "d": "2026-12-08",
+     "c": 1205,
+     "v": 1638046
     }
    ]
   },
@@ -5874,11 +5874,6 @@
    "cap": "Mid",
    "screenerId": "1274653",
    "prices": [
-    {
-     "d": "2026-08-10",
-     "c": 9275,
-     "v": 185771
-    },
     {
      "d": "2026-08-11",
      "c": 9125,
@@ -6283,6 +6278,11 @@
      "d": "2026-12-07",
      "c": 7309,
      "v": 445739
+    },
+    {
+     "d": "2026-12-08",
+     "c": 7648,
+     "v": 629485
     }
    ]
   },
@@ -6293,11 +6293,6 @@
    "cap": "Mid",
    "screenerId": "1274137",
    "prices": [
-    {
-     "d": "2026-08-10",
-     "c": 14115,
-     "v": 296455
-    },
     {
      "d": "2026-08-11",
      "c": 14023,
@@ -6702,6 +6697,11 @@
      "d": "2026-12-07",
      "c": 13477,
      "v": 715304
+    },
+    {
+     "d": "2026-12-08",
+     "c": 13666,
+     "v": 444280
     }
    ]
   },
@@ -6712,11 +6712,6 @@
    "cap": "Mid",
    "screenerId": "3305",
    "prices": [
-    {
-     "d": "2026-08-10",
-     "c": 47.5,
-     "v": 62941917
-    },
     {
      "d": "2026-08-11",
      "c": 47.5,
@@ -7121,6 +7116,11 @@
      "d": "2026-12-07",
      "c": 34.85,
      "v": 38248437
+    },
+    {
+     "d": "2026-12-08",
+     "c": 34.88,
+     "v": 53629504
     }
    ]
   },
@@ -7131,11 +7131,6 @@
    "cap": "Small",
    "screenerId": "1275358",
    "prices": [
-    {
-     "d": "2026-08-10",
-     "c": 3735.1,
-     "v": 4472276
-    },
     {
      "d": "2026-08-11",
      "c": 3717.7,
@@ -7540,11 +7535,120 @@
      "d": "2026-12-07",
      "c": 2723,
      "v": 1033951
+    },
+    {
+     "d": "2026-12-08",
+     "c": 2743,
+     "v": 1060516
     }
    ]
   }
  ],
  "announcements": [
+  {
+   "id": "db7de766b33a",
+   "symbol": "POLYCAB",
+   "company": "Polycab India",
+   "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
+   "summary": "Polycab India to meet Hillfort Capital one-on-one on Dec 11, 2026, in Mumbai.",
+   "date": "2026-12-08T18:34:34+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=80164b8a-ef86-4ac3-b244-dc82d6085faa.pdf",
+   "category": "investor_meetings",
+   "score": 0,
+   "tier": "routine",
+   "reason": "Investor meeting / deck · only a notice of a future event",
+   "classifiedBy": "rules",
+   "related": [
+    {
+     "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9822c397-8264-45f8-b422-102511759447.pdf"
+    }
+   ]
+  },
+  {
+   "id": "f7a257371c3a",
+   "symbol": "ADANIENT",
+   "company": "Adani Enterprises",
+   "title": "Announcement under Regulation 30 (LODR)-Acquisition",
+   "summary": "AdaniConneX JV incorporates AdaniConneX Global IFSC Ltd on Dec 8, 2026, with ₹5 lakh paid-up for global treasury.",
+   "date": "2026-12-08T16:57:00+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5b6dceaa-9e56-4441-a5be-28b106ea21b3.pdf",
+   "category": "mna",
+   "score": 25,
+   "tier": "routine",
+   "reason": "M&A / corporate restructuring · immaterial: ₹5.0 lakh vs ₹3,47,398 Cr market cap",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "90f33dbaaba2",
+   "symbol": "INFY",
+   "company": "Infosys",
+   "title": "Infosys And TITAN Group Enter Strategic Collaboration To Drive AI-Led Digital Transformation",
+   "summary": "Infosys and TITAN Group announce strategic collaboration for AI-led digital transformation across global operations.",
+   "date": "2026-12-08T15:30:31+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=996e313e-8028-4939-8529-63d1aa38851f.pdf",
+   "category": "press_release",
+   "score": 30,
+   "tier": "routine",
+   "classifiedBy": "llm",
+   "reason": "Rules unsure; model offline — unranked"
+  },
+  {
+   "id": "88cfd7b6c954",
+   "symbol": "DIXON",
+   "company": "Dixon Technologies",
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "summary": "Announcement under Regulation 30 of SEBI LODR- Newspaper Publication regarding completion of dispatch of Postal Ballot Notice and intimation of remote e-voting facility.",
+   "date": "2026-12-08T15:01:47+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ceba5b64-c264-4276-940f-10495ddb18d0.pdf",
+   "category": "unclassified",
+   "score": 5,
+   "tier": "routine",
+   "reason": "Routine compliance paperwork",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "fbb468e6314c",
+   "symbol": "LT",
+   "company": "Larsen & Toubro",
+   "title": "Execution Of Joint Venture Agreement Between L&T Energy Green Tech Limited And Panipat Green Hydrogen Private Limited, Its Subsidiary, With Torrent Power Limited",
+   "summary": "Torrent Power acquires 49% in L&T's Panipat Green Hydrogen JV for ₹129.72 cr; 10 KTPA project.",
+   "date": "2026-12-08T13:25:23+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ffbb3dc5-3ba1-4037-b199-36181cc9c410.pdf",
+   "category": "mna",
+   "score": 75,
+   "tier": "critical",
+   "reason": "M&A / corporate restructuring",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "c170244d1bcb",
+   "symbol": "ICICIBANK",
+   "company": "ICICI Bank",
+   "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+   "summary": "ICICI Bank allots 623,341 equity shares of ₹2 each on December 8, 2026 under ESOS-2000.",
+   "date": "2026-12-08T10:53:40+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1519add6-6abd-4506-b851-eb1cc6eeaaee.pdf",
+   "category": "unclassified",
+   "score": 8,
+   "tier": "routine",
+   "reason": "ESOP allotment — routine dilution, tiny",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "5f3d5eaf4b7e",
+   "symbol": "LT",
+   "company": "Larsen & Toubro",
+   "title": "Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)",
+   "summary": "L&T wins two significant residential orders in Mumbai region, each ₹1,000–2,500 Cr, on Dec 8.",
+   "date": "2026-12-08T09:45:32+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=562c1c30-eb18-4f03-b867-3dfe8d7b463a.pdf",
+   "category": "press_release",
+   "score": 25,
+   "tier": "routine",
+   "reason": "Company news · immaterial: ₹0.0 lakh vs ₹5,72,381 Cr market cap",
+   "classifiedBy": "rules"
+  },
   {
    "id": "6b64c98b8666",
    "symbol": "BHARTIARTL",
@@ -7622,26 +7726,6 @@
    "reason": "Rules unsure; model offline — unranked"
   },
   {
-   "id": "67d080fbd750",
-   "symbol": "POLYCAB",
-   "company": "Polycab India",
-   "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
-   "summary": "Investor meets: Citadel on Dec 10 and Carlenian Capital on Dec 11, 2026.",
-   "date": "2026-12-07T16:51:34+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9822c397-8264-45f8-b422-102511759447.pdf",
-   "category": "investor_meetings",
-   "score": 0,
-   "tier": "routine",
-   "reason": "Investor meeting / deck · only a notice of a future event",
-   "classifiedBy": "rules",
-   "related": [
-    {
-     "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e4e93bb2-196f-45ab-843d-118787ff7080.pdf"
-    }
-   ]
-  },
-  {
    "id": "c6c3a41acae2",
    "symbol": "TRENT",
    "company": "Trent",
@@ -7701,6 +7785,20 @@
    "score": 75,
    "tier": "critical",
    "reason": "M&A / corporate restructuring",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "585d39aca030",
+   "symbol": "POLYCAB",
+   "company": "Polycab India",
+   "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
+   "summary": "Investor meets: FACT Capital and Dolat Capital on Dec 11, Sohum AMC on Dec 15, 2026.",
+   "date": "2026-12-05T18:23:37+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e4e93bb2-196f-45ab-843d-118787ff7080.pdf",
+   "category": "investor_meetings",
+   "score": 0,
+   "tier": "routine",
+   "reason": "Investor meeting / deck · only a notice of a future event",
    "classifiedBy": "rules"
   },
   {
@@ -8263,13 +8361,7 @@
    "score": 15,
    "tier": "routine",
    "reason": "Investor meeting / deck",
-   "classifiedBy": "rules",
-   "related": [
-    {
-     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=65da902c-a983-4348-82f8-5aa6299ed755.pdf"
-    }
-   ]
+   "classifiedBy": "rules"
   },
   {
    "id": "3dc4b2579f3f",
@@ -8292,10 +8384,6 @@
     {
      "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=59854c76-de00-4260-845d-4dec60857bab.pdf"
-    },
-    {
-     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=30135d23-cbb4-4e12-8dd7-5334957b09d1.pdf"
     }
    ]
   },
@@ -9538,20 +9626,6 @@
    "tier": "notable",
    "reason": "Company news",
    "classifiedBy": "rules"
-  },
-  {
-   "id": "7935d5d52e75",
-   "symbol": "ADANIENT",
-   "company": "Adani Enterprises",
-   "title": "Announcement under Regulation 30 (LODR)-Acquisition",
-   "summary": "ACX completed 100% acquisition of Vizag Mega Data Center Park Limited on November 8, 2026.",
-   "date": "2026-11-08T17:27:08+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5143cb57-7f56-4ad6-8714-61aa677d1cb2.pdf",
-   "category": "mna",
-   "score": 75,
-   "tier": "critical",
-   "reason": "M&A / corporate restructuring",
-   "classifiedBy": "rules"
   }
  ],
  "cost": [
@@ -9651,8 +9725,8 @@
   }
  ],
  "stats": {
-  "total": 29,
-  "byRules": 24,
-  "byLlm": 5
+  "total": 24,
+  "byRules": 20,
+  "byLlm": 4
  }
 }
