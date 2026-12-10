@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T00:03:48.780Z",
+ "generatedAt": "2026-12-10T04:06:29.615Z",
  "holdings": [
   {
    "symbol": "RELIANCE",
@@ -8,11 +8,6 @@
    "cap": "Large",
    "screenerId": "2726",
    "prices": [
-    {
-     "d": "2026-08-11",
-     "c": 1323.9,
-     "v": 10288456
-    },
     {
      "d": "2026-08-12",
      "c": 1329,
@@ -417,6 +412,16 @@
      "d": "2026-12-08",
      "c": 1327.1,
      "v": 24118973
+    },
+    {
+     "d": "2026-12-09",
+     "c": 1324.9,
+     "v": 23396775
+    },
+    {
+     "d": "2026-12-10",
+     "c": 1315,
+     "v": 711949
     }
    ]
   },
@@ -427,11 +432,6 @@
    "cap": "Large",
    "screenerId": "1298",
    "prices": [
-    {
-     "d": "2026-08-11",
-     "c": 729,
-     "v": 32044408
-    },
     {
      "d": "2026-08-12",
      "c": 729,
@@ -836,6 +836,16 @@
      "d": "2026-12-08",
      "c": 870.9,
      "v": 33141850
+    },
+    {
+     "d": "2026-12-09",
+     "c": 866.5,
+     "v": 23879475
+    },
+    {
+     "d": "2026-12-10",
+     "c": 866.1,
+     "v": 1860942
     }
    ]
   },
@@ -846,11 +856,6 @@
    "cap": "Large",
    "screenerId": "1384",
    "prices": [
-    {
-     "d": "2026-08-11",
-     "c": 1429.6,
-     "v": 12001424
-    },
     {
      "d": "2026-08-12",
      "c": 1431.7,
@@ -1255,6 +1260,16 @@
      "d": "2026-12-08",
      "c": 1666.5,
      "v": 16660775
+    },
+    {
+     "d": "2026-12-09",
+     "c": 1665.3,
+     "v": 13431690
+    },
+    {
+     "d": "2026-12-10",
+     "c": 1674.3,
+     "v": 616249
     }
    ]
   },
@@ -1265,11 +1280,6 @@
    "cap": "Large",
    "screenerId": "467",
    "prices": [
-    {
-     "d": "2026-08-11",
-     "c": 1915.2,
-     "v": 10232410
-    },
     {
      "d": "2026-08-12",
      "c": 1945,
@@ -1674,6 +1684,16 @@
      "d": "2026-12-08",
      "c": 2033.8,
      "v": 6543419
+    },
+    {
+     "d": "2026-12-09",
+     "c": 2030.9,
+     "v": 7682310
+    },
+    {
+     "d": "2026-12-10",
+     "c": 2036.2,
+     "v": 309375
     }
    ]
   },
@@ -1684,11 +1704,6 @@
    "cap": "Large",
    "screenerId": "1489",
    "prices": [
-    {
-     "d": "2026-08-11",
-     "c": 1190.7,
-     "v": 10317127
-    },
     {
      "d": "2026-08-12",
      "c": 1176.1,
@@ -2093,6 +2108,16 @@
      "d": "2026-12-08",
      "c": 1228.9,
      "v": 22985039
+    },
+    {
+     "d": "2026-12-09",
+     "c": 1252.8,
+     "v": 11046582
+    },
+    {
+     "d": "2026-12-10",
+     "c": 1224.2,
+     "v": 1258097
     }
    ]
   },
@@ -2103,11 +2128,6 @@
    "cap": "Large",
    "screenerId": "1870",
    "prices": [
-    {
-     "d": "2026-08-11",
-     "c": 4037.4,
-     "v": 1467278
-    },
     {
      "d": "2026-08-12",
      "c": 4020,
@@ -2512,6 +2532,16 @@
      "d": "2026-12-08",
      "c": 4160,
      "v": 2390978
+    },
+    {
+     "d": "2026-12-09",
+     "c": 4137.5,
+     "v": 2126639
+    },
+    {
+     "d": "2026-12-10",
+     "c": 4145.5,
+     "v": 60484
     }
    ]
   },
@@ -2522,11 +2552,6 @@
    "cap": "Large",
    "screenerId": "1552",
    "prices": [
-    {
-     "d": "2026-08-11",
-     "c": 279,
-     "v": 14209607
-    },
     {
      "d": "2026-08-12",
      "c": 276.15,
@@ -2931,6 +2956,16 @@
      "d": "2026-12-08",
      "c": 301.8,
      "v": 9479175
+    },
+    {
+     "d": "2026-12-09",
+     "c": 300.5,
+     "v": 10633760
+    },
+    {
+     "d": "2026-12-10",
+     "c": 301.05,
+     "v": 475001
     }
    ]
   },
@@ -2941,11 +2976,6 @@
    "cap": "Large",
    "screenerId": "3245",
    "prices": [
-    {
-     "d": "2026-08-11",
-     "c": 1942,
-     "v": 2201696
-    },
     {
      "d": "2026-08-12",
      "c": 1944,
@@ -3350,6 +3380,16 @@
      "d": "2026-12-08",
      "c": 1920,
      "v": 1749192
+    },
+    {
+     "d": "2026-12-09",
+     "c": 1937.1,
+     "v": 1505169
+    },
+    {
+     "d": "2026-12-10",
+     "c": 1927.5,
+     "v": 44078
     }
    ]
   },
@@ -3360,11 +3400,6 @@
    "cap": "Large",
    "screenerId": "295",
    "prices": [
-    {
-     "d": "2026-08-11",
-     "c": 2735.5,
-     "v": 969622
-    },
     {
      "d": "2026-08-12",
      "c": 2740,
@@ -3769,6 +3804,16 @@
      "d": "2026-12-08",
      "c": 2599.6,
      "v": 1291654
+    },
+    {
+     "d": "2026-12-09",
+     "c": 2575.8,
+     "v": 610283
+    },
+    {
+     "d": "2026-12-10",
+     "c": 2581.4,
+     "v": 29667
     }
    ]
   },
@@ -3779,11 +3824,6 @@
    "cap": "Large",
    "screenerId": "3373",
    "prices": [
-    {
-     "d": "2026-08-11",
-     "c": 188.25,
-     "v": 22163611
-    },
     {
      "d": "2026-08-12",
      "c": 186.2,
@@ -4188,6 +4228,16 @@
      "d": "2026-12-08",
      "c": 165.6,
      "v": 37540601
+    },
+    {
+     "d": "2026-12-09",
+     "c": 163.75,
+     "v": 22674206
+    },
+    {
+     "d": "2026-12-10",
+     "c": 163.9,
+     "v": 867020
     }
    ]
   },
@@ -4198,11 +4248,6 @@
    "cap": "Large",
    "screenerId": "56",
    "prices": [
-    {
-     "d": "2026-08-11",
-     "c": 2995.5,
-     "v": 1527513
-    },
     {
      "d": "2026-08-12",
      "c": 2985.7,
@@ -4607,6 +4652,16 @@
      "d": "2026-12-08",
      "c": 2566.8,
      "v": 2399309
+    },
+    {
+     "d": "2026-12-09",
+     "c": 2514,
+     "v": 2414253
+    },
+    {
+     "d": "2026-12-10",
+     "c": 2520.3,
+     "v": 84641
     }
    ]
   },
@@ -4617,11 +4672,6 @@
    "cap": "Large",
    "screenerId": "3467",
    "prices": [
-    {
-     "d": "2026-08-11",
-     "c": 3000,
-     "v": 644117
-    },
     {
      "d": "2026-08-12",
      "c": 2987,
@@ -5026,6 +5076,16 @@
      "d": "2026-12-08",
      "c": 3302,
      "v": 732670
+    },
+    {
+     "d": "2026-12-09",
+     "c": 3295,
+     "v": 547712
+    },
+    {
+     "d": "2026-12-10",
+     "c": 3269,
+     "v": 26082
     }
    ]
   },
@@ -5036,11 +5096,6 @@
    "cap": "Large",
    "screenerId": "2478",
    "prices": [
-    {
-     "d": "2026-08-11",
-     "c": 1685.8,
-     "v": 1164065
-    },
     {
      "d": "2026-08-12",
      "c": 1701.5,
@@ -5445,6 +5500,16 @@
      "d": "2026-12-08",
      "c": 1571.5,
      "v": 845228
+    },
+    {
+     "d": "2026-12-09",
+     "c": 1560,
+     "v": 776529
+    },
+    {
+     "d": "2026-12-10",
+     "c": 1591,
+     "v": 60146
     }
    ]
   },
@@ -5455,11 +5520,6 @@
    "cap": "Mid",
    "screenerId": "567",
    "prices": [
-    {
-     "d": "2026-08-11",
-     "c": 1191,
-     "v": 8901895
-    },
     {
      "d": "2026-08-12",
      "c": 1205,
@@ -5864,6 +5924,16 @@
      "d": "2026-12-08",
      "c": 1205,
      "v": 1638046
+    },
+    {
+     "d": "2026-12-09",
+     "c": 1230,
+     "v": 2232636
+    },
+    {
+     "d": "2026-12-10",
+     "c": 1230.3,
+     "v": 410682
     }
    ]
   },
@@ -5874,11 +5944,6 @@
    "cap": "Mid",
    "screenerId": "1274653",
    "prices": [
-    {
-     "d": "2026-08-11",
-     "c": 9125,
-     "v": 376918
-    },
     {
      "d": "2026-08-12",
      "c": 9289,
@@ -6283,6 +6348,16 @@
      "d": "2026-12-08",
      "c": 7648,
      "v": 629485
+    },
+    {
+     "d": "2026-12-09",
+     "c": 7539.5,
+     "v": 289594
+    },
+    {
+     "d": "2026-12-10",
+     "c": 7553.5,
+     "v": 29281
     }
    ]
   },
@@ -6293,11 +6368,6 @@
    "cap": "Mid",
    "screenerId": "1274137",
    "prices": [
-    {
-     "d": "2026-08-11",
-     "c": 14023,
-     "v": 156554
-    },
     {
      "d": "2026-08-12",
      "c": 13800,
@@ -6702,6 +6772,16 @@
      "d": "2026-12-08",
      "c": 13666,
      "v": 444280
+    },
+    {
+     "d": "2026-12-09",
+     "c": 12895,
+     "v": 852486
+    },
+    {
+     "d": "2026-12-10",
+     "c": 12839,
+     "v": 37931
     }
    ]
   },
@@ -6712,11 +6792,6 @@
    "cap": "Mid",
    "screenerId": "3305",
    "prices": [
-    {
-     "d": "2026-08-11",
-     "c": 47.5,
-     "v": 40745842
-    },
     {
      "d": "2026-08-12",
      "c": 47.35,
@@ -7121,6 +7196,16 @@
      "d": "2026-12-08",
      "c": 34.88,
      "v": 53629504
+    },
+    {
+     "d": "2026-12-09",
+     "c": 34.52,
+     "v": 46498166
+    },
+    {
+     "d": "2026-12-10",
+     "c": 34.79,
+     "v": 2527087
     }
    ]
   },
@@ -7131,11 +7216,6 @@
    "cap": "Small",
    "screenerId": "1275358",
    "prices": [
-    {
-     "d": "2026-08-11",
-     "c": 3717.7,
-     "v": 2289939
-    },
     {
      "d": "2026-08-12",
      "c": 3828,
@@ -7540,11 +7620,123 @@
      "d": "2026-12-08",
      "c": 2743,
      "v": 1060516
+    },
+    {
+     "d": "2026-12-09",
+     "c": 2715,
+     "v": 549146
+    },
+    {
+     "d": "2026-12-10",
+     "c": 2733.9,
+     "v": 39640
     }
    ]
   }
  ],
  "announcements": [
+  {
+   "id": "3e358ed2d701",
+   "symbol": "ZYDUSLIFE",
+   "company": "Zydus Lifesciences",
+   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "summary": "Zydus signs exclusive US/Canada licence and supply pact with Polpharma for guselkumab biosimilar PB019.",
+   "date": "2026-12-09T19:00:31+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9dc435af-5149-4aab-ad3d-679344ec3ae7.pdf",
+   "category": "press_release",
+   "score": 30,
+   "tier": "routine",
+   "classifiedBy": "llm",
+   "reason": "Rules unsure; model offline — unranked",
+   "related": [
+    {
+     "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9f9bf393-a41d-459a-8ce4-01dde2351084.pdf"
+    }
+   ]
+  },
+  {
+   "id": "caa4acdf0b21",
+   "symbol": "LT",
+   "company": "Larsen & Toubro",
+   "title": "Updates With Regard To Scheme Of Arrangement",
+   "summary": "NCLT dispenses shareholder/creditor meetings for L&T's amalgamation with WOS L&T Power Development; appointed date April 1, 2026.",
+   "date": "2026-12-09T18:40:08+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5df4c94a-fc0a-4cdb-be40-5bfa00cfdae7.pdf",
+   "category": "mna",
+   "score": 75,
+   "tier": "critical",
+   "reason": "M&A / corporate restructuring",
+   "classifiedBy": "rules",
+   "related": [
+    {
+     "title": "Execution Of Joint Venture Agreement Between L&T Energy Green Tech Limited And Panipat Green Hydrogen Private Limited, Its Subsidiary, With Torrent Power Limited",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ffbb3dc5-3ba1-4037-b199-36181cc9c410.pdf"
+    }
+   ]
+  },
+  {
+   "id": "4fb2eec07cac",
+   "symbol": "BHARTIARTL",
+   "company": "Bharti Airtel",
+   "title": "Disclosure Under Regulation 30 Of SEBI (LODR), Regulations, 2015",
+   "summary": "DoT imposes ₹1,44,000 penalty on Bharti Airtel for subscriber verification violation; company to pay, not contest.",
+   "date": "2026-12-09T16:07:38+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cf8a70bd-e148-4f4d-82bc-ee2037b07bdf.pdf",
+   "category": "litigation",
+   "score": 25,
+   "tier": "routine",
+   "reason": "Legal / regulatory action · immaterial: ₹1.4 lakh vs ₹12,70,356 Cr market cap",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "03c9645ec968",
+   "symbol": "HDFCBANK",
+   "company": "HDFC Bank",
+   "title": "Shareholder Meeting / Postal Ballot-Notice of Postal Ballot",
+   "summary": "Postal ballot seeks approval for Rangan’s ED reappointment, Bhanwala independent director; e-voting Dec 10-Jan 8.",
+   "date": "2026-12-09T16:00:16+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7b2b0061-b678-45bc-a01f-95223854b3cb.pdf",
+   "category": "postal_ballot",
+   "score": 10,
+   "tier": "routine",
+   "reason": "Postal ballot",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "fea722ee68a8",
+   "symbol": "ICICIBANK",
+   "company": "ICICI Bank",
+   "title": "Disclosure Under Regulation 30 Read With Para A Of Schedule III And Regulation 46(2) Of The SEBI (LODR) Regulations, 2015",
+   "summary": "ICICI Bank to meet investors Dec 15 at Citi tour, Dec 16 at Goldman Sachs virtual corporate day.",
+   "date": "2026-12-09T15:29:46+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=56518bdb-da2c-4b4c-829d-20172368a8f2.pdf",
+   "category": "press_release",
+   "score": 30,
+   "tier": "routine",
+   "classifiedBy": "llm",
+   "reason": "Rules unsure; model offline — unranked"
+  },
+  {
+   "id": "1e05540cfafd",
+   "symbol": "DIXON",
+   "company": "Dixon Technologies",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+   "summary": "Dixon met C-Worldwide Asset Management on 8 Dec 2026; no unpublished price-sensitive information shared.",
+   "date": "2026-12-09T11:38:32+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ff815bc0-0a20-498c-9c50-1388824b94f1.pdf",
+   "category": "investor_meetings",
+   "score": 15,
+   "tier": "routine",
+   "reason": "Investor meeting / deck",
+   "classifiedBy": "rules",
+   "related": [
+    {
+     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e706afa7-20b7-44e7-bd10-935b0df909a3.pdf"
+    }
+   ]
+  },
   {
    "id": "db7de766b33a",
    "symbol": "POLYCAB",
@@ -7605,20 +7797,6 @@
    "score": 5,
    "tier": "routine",
    "reason": "Routine compliance paperwork",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "fbb468e6314c",
-   "symbol": "LT",
-   "company": "Larsen & Toubro",
-   "title": "Execution Of Joint Venture Agreement Between L&T Energy Green Tech Limited And Panipat Green Hydrogen Private Limited, Its Subsidiary, With Torrent Power Limited",
-   "summary": "Torrent Power acquires 49% in L&T's Panipat Green Hydrogen JV for ₹129.72 cr; 10 KTPA project.",
-   "date": "2026-12-08T13:25:23+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ffbb3dc5-3ba1-4037-b199-36181cc9c410.pdf",
-   "category": "mna",
-   "score": 75,
-   "tier": "critical",
-   "reason": "M&A / corporate restructuring",
    "classifiedBy": "rules"
   },
   {
@@ -7698,20 +7876,6 @@
    "classifiedBy": "rules"
   },
   {
-   "id": "061610a7cfd2",
-   "symbol": "DIXON",
-   "company": "Dixon Technologies",
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-   "summary": "Dixon Technologies to meet Matthews Asia and Balyasny AM on 7 Dec 2026; no UPSI shared.",
-   "date": "2026-12-07T19:01:16+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e706afa7-20b7-44e7-bd10-935b0df909a3.pdf",
-   "category": "investor_meetings",
-   "score": 15,
-   "tier": "routine",
-   "reason": "Investor meeting / deck",
-   "classifiedBy": "rules"
-  },
-  {
    "id": "50fc3706e88d",
    "symbol": "BHARTIARTL",
    "company": "Bharti Airtel",
@@ -7738,26 +7902,6 @@
    "tier": "routine",
    "reason": "Investor meeting / deck · only a notice of a future event",
    "classifiedBy": "rules"
-  },
-  {
-   "id": "8fce25db979d",
-   "symbol": "ZYDUSLIFE",
-   "company": "Zydus Lifesciences",
-   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
-   "summary": "Zydus acquires worldwide rights to Richter's romiplostim biosimilar RGB-17; financial terms undisclosed.",
-   "date": "2026-12-07T12:00:47+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9f9bf393-a41d-459a-8ce4-01dde2351084.pdf",
-   "category": "press_release",
-   "score": 30,
-   "tier": "routine",
-   "classifiedBy": "llm",
-   "reason": "Rules unsure; model offline — unranked",
-   "related": [
-    {
-     "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1d6c47a9-1f10-42bd-9f2a-76b4dfa4639b.pdf"
-    }
-   ]
   },
   {
    "id": "905127a16d3f",
@@ -7827,13 +7971,7 @@
    "score": 15,
    "tier": "routine",
    "reason": "Investor meeting / deck",
-   "classifiedBy": "rules",
-   "related": [
-    {
-     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ed79e08c-ba4d-45d9-bbfe-17f2fc250b0c.pdf"
-    }
-   ]
+   "classifiedBy": "rules"
   },
   {
    "id": "5c4fe7c1f4a8",
@@ -7848,6 +7986,20 @@
    "tier": "routine",
    "reason": "Routine compliance paperwork",
    "classifiedBy": "rules"
+  },
+  {
+   "id": "7b3cc27e2ead",
+   "symbol": "ZYDUSLIFE",
+   "company": "Zydus Lifesciences",
+   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "summary": "USFDA inspection at Zydus' Ahmedabad SEZ transdermal plant concludes with nil observations (Nov 30-Dec 4, 2026).",
+   "date": "2026-12-04T16:06:04+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1d6c47a9-1f10-42bd-9f2a-76b4dfa4639b.pdf",
+   "category": "press_release",
+   "score": 30,
+   "tier": "routine",
+   "classifiedBy": "llm",
+   "reason": "Rules unsure; model offline — unranked"
   },
   {
    "id": "2eaaa03e05df",
@@ -9542,90 +9694,6 @@
    "tier": "notable",
    "reason": "Capital raise / return",
    "classifiedBy": "rules"
-  },
-  {
-   "id": "d12fd1c37882",
-   "symbol": "KAYNES",
-   "company": "Kaynes Technology",
-   "title": "Board Meeting Intimation for Approval Of The Unaudited Financial Results Q2 2026-27.",
-   "summary": "Board meeting on November 14, 2026 to consider Q2 and half-year FY2026 financial results.",
-   "date": "2026-11-09T18:56:43+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e1de0f76-bc9a-4648-b56b-ee58e4ffcb36.pdf",
-   "category": "results",
-   "score": 50,
-   "tier": "notable",
-   "reason": "Quarterly results filed · only a notice of a future event",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "bfcfbe3c0063",
-   "symbol": "ASIANPAINT",
-   "company": "Asian Paints",
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "summary": "Asian Paints to meet Morgan Stanley and BlackRock in Singapore on 18-19 November 2026.",
-   "date": "2026-11-09T18:04:50+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8a988798-8c55-42be-a6ce-6cb97abd6d5c.pdf",
-   "category": "investor_meetings",
-   "score": 0,
-   "tier": "routine",
-   "reason": "Investor meeting / deck · only a notice of a future event",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "e580f7c3ff68",
-   "symbol": "TATASTEEL",
-   "company": "Tata Steel",
-   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-   "summary": "Newspaper Advertisement - Disclosure under Regulation 30 of SEBI Listing Regulations",
-   "date": "2026-11-09T14:10:30+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a49dd503-8f9b-4631-a016-8eeaf6578790.pdf",
-   "category": "unclassified",
-   "score": 5,
-   "tier": "routine",
-   "reason": "Routine compliance paperwork",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "80675e248a00",
-   "symbol": "ICICIBANK",
-   "company": "ICICI Bank",
-   "title": "Disclosure Under Regulation 30 Read With Para A Of Schedule III And Regulation 46(2) Of The SEBI (LODR) Regulations, 2015",
-   "summary": "ICICI Bank disclosed investor meets from November 16-19, 2026, including CLSA, Investec, JM Financial, and Morgan Stanley events.",
-   "date": "2026-11-09T13:32:31+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5d528b54-cd3f-477f-9539-fff4ab659b43.pdf",
-   "category": "investor_meetings",
-   "score": 15,
-   "tier": "routine",
-   "reason": "Investor meeting / deck",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "3c07236b6e0c",
-   "symbol": "TRENT",
-   "company": "Trent",
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "summary": "Trent announces analyst and institutional investor meetings from 17-26 November 2026.",
-   "date": "2026-11-09T13:01:18+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=bca602f2-cf50-4964-8641-a88186d2b914.pdf",
-   "category": "investor_meetings",
-   "score": 0,
-   "tier": "routine",
-   "reason": "Investor meeting / deck · only a notice of a future event",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "c5ba3c8c7175",
-   "symbol": "LT",
-   "company": "Larsen & Toubro",
-   "title": "Announcement under Regulation 30 (LODR) - Bagging/receiving of order(s) or contract(s)",
-   "summary": "L&T wins Noida Metro order for 15.1 km viaduct, 10 stations, to complete in 36 months.",
-   "date": "2026-11-09T10:35:44+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8269aea9-54c0-4a24-a615-6dda0ab8f054.pdf",
-   "category": "press_release",
-   "score": 35,
-   "tier": "notable",
-   "reason": "Company news",
-   "classifiedBy": "rules"
   }
  ],
  "cost": [
@@ -9725,8 +9793,8 @@
   }
  ],
  "stats": {
-  "total": 24,
-  "byRules": 20,
-  "byLlm": 4
+  "total": 22,
+  "byRules": 17,
+  "byLlm": 5
  }
 }
