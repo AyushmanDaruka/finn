@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T04:06:29.615Z",
+ "generatedAt": "2026-12-11T06:34:52.067Z",
  "holdings": [
   {
    "symbol": "RELIANCE",
@@ -8,11 +8,6 @@
    "cap": "Large",
    "screenerId": "2726",
    "prices": [
-    {
-     "d": "2026-08-12",
-     "c": 1329,
-     "v": 8491924
-    },
     {
      "d": "2026-08-13",
      "c": 1317,
@@ -420,8 +415,13 @@
     },
     {
      "d": "2026-12-10",
-     "c": 1315,
-     "v": 711949
+     "c": 1278.8,
+     "v": 22831578
+    },
+    {
+     "d": "2026-12-11",
+     "c": 1279.7,
+     "v": 6661127
     }
    ]
   },
@@ -432,11 +432,6 @@
    "cap": "Large",
    "screenerId": "1298",
    "prices": [
-    {
-     "d": "2026-08-12",
-     "c": 729,
-     "v": 28854345
-    },
     {
      "d": "2026-08-13",
      "c": 725,
@@ -844,8 +839,13 @@
     },
     {
      "d": "2026-12-10",
-     "c": 866.1,
-     "v": 1860942
+     "c": 854,
+     "v": 25335219
+    },
+    {
+     "d": "2026-12-11",
+     "c": 856.65,
+     "v": 11545305
     }
    ]
   },
@@ -856,11 +856,6 @@
    "cap": "Large",
    "screenerId": "1384",
    "prices": [
-    {
-     "d": "2026-08-12",
-     "c": 1431.7,
-     "v": 8757966
-    },
     {
      "d": "2026-08-13",
      "c": 1406.8,
@@ -1268,8 +1263,13 @@
     },
     {
      "d": "2026-12-10",
-     "c": 1674.3,
-     "v": 616249
+     "c": 1660,
+     "v": 12364064
+    },
+    {
+     "d": "2026-12-11",
+     "c": 1649.9,
+     "v": 2943714
     }
    ]
   },
@@ -1280,11 +1280,6 @@
    "cap": "Large",
    "screenerId": "467",
    "prices": [
-    {
-     "d": "2026-08-12",
-     "c": 1945,
-     "v": 11220277
-    },
     {
      "d": "2026-08-13",
      "c": 1939.1,
@@ -1692,8 +1687,13 @@
     },
     {
      "d": "2026-12-10",
-     "c": 2036.2,
-     "v": 309375
+     "c": 2000,
+     "v": 8794231
+    },
+    {
+     "d": "2026-12-11",
+     "c": 1999.5,
+     "v": 1877351
     }
    ]
   },
@@ -1704,11 +1704,6 @@
    "cap": "Large",
    "screenerId": "1489",
    "prices": [
-    {
-     "d": "2026-08-12",
-     "c": 1176.1,
-     "v": 7937754
-    },
     {
      "d": "2026-08-13",
      "c": 1175,
@@ -2116,8 +2111,13 @@
     },
     {
      "d": "2026-12-10",
-     "c": 1224.2,
-     "v": 1258097
+     "c": 1228,
+     "v": 8532580
+    },
+    {
+     "d": "2026-12-11",
+     "c": 1210.6,
+     "v": 6562831
     }
    ]
   },
@@ -2128,11 +2128,6 @@
    "cap": "Large",
    "screenerId": "1870",
    "prices": [
-    {
-     "d": "2026-08-12",
-     "c": 4020,
-     "v": 2394392
-    },
     {
      "d": "2026-08-13",
      "c": 4070.7,
@@ -2540,8 +2535,13 @@
     },
     {
      "d": "2026-12-10",
-     "c": 4145.5,
-     "v": 60484
+     "c": 4113,
+     "v": 1185993
+    },
+    {
+     "d": "2026-12-11",
+     "c": 4099.9,
+     "v": 359655
     }
    ]
   },
@@ -2552,11 +2552,6 @@
    "cap": "Large",
    "screenerId": "1552",
    "prices": [
-    {
-     "d": "2026-08-12",
-     "c": 276.15,
-     "v": 13686925
-    },
     {
      "d": "2026-08-13",
      "c": 278.5,
@@ -2964,8 +2959,13 @@
     },
     {
      "d": "2026-12-10",
-     "c": 301.05,
-     "v": 475001
+     "c": 301.1,
+     "v": 8154746
+    },
+    {
+     "d": "2026-12-11",
+     "c": 299.65,
+     "v": 5478111
     }
    ]
   },
@@ -2976,11 +2976,6 @@
    "cap": "Large",
    "screenerId": "3245",
    "prices": [
-    {
-     "d": "2026-08-12",
-     "c": 1944,
-     "v": 1553082
-    },
     {
      "d": "2026-08-13",
      "c": 1932,
@@ -3388,8 +3383,13 @@
     },
     {
      "d": "2026-12-10",
-     "c": 1927.5,
-     "v": 44078
+     "c": 1918,
+     "v": 1932092
+    },
+    {
+     "d": "2026-12-11",
+     "c": 1922.4,
+     "v": 653980
     }
    ]
   },
@@ -3400,11 +3400,6 @@
    "cap": "Large",
    "screenerId": "295",
    "prices": [
-    {
-     "d": "2026-08-12",
-     "c": 2740,
-     "v": 662829
-    },
     {
      "d": "2026-08-13",
      "c": 2755.5,
@@ -3812,8 +3807,13 @@
     },
     {
      "d": "2026-12-10",
-     "c": 2581.4,
-     "v": 29667
+     "c": 2572.7,
+     "v": 320099
+    },
+    {
+     "d": "2026-12-11",
+     "c": 2568.1,
+     "v": 159935
     }
    ]
   },
@@ -3824,11 +3824,6 @@
    "cap": "Large",
    "screenerId": "3373",
    "prices": [
-    {
-     "d": "2026-08-12",
-     "c": 186.2,
-     "v": 37852539
-    },
     {
      "d": "2026-08-13",
      "c": 184.85,
@@ -4236,8 +4231,13 @@
     },
     {
      "d": "2026-12-10",
-     "c": 163.9,
-     "v": 867020
+     "c": 162.16,
+     "v": 27120592
+    },
+    {
+     "d": "2026-12-11",
+     "c": 160.47,
+     "v": 9207997
     }
    ]
   },
@@ -4248,11 +4248,6 @@
    "cap": "Large",
    "screenerId": "56",
    "prices": [
-    {
-     "d": "2026-08-12",
-     "c": 2985.7,
-     "v": 1228384
-    },
     {
      "d": "2026-08-13",
      "c": 2964.9,
@@ -4660,8 +4655,13 @@
     },
     {
      "d": "2026-12-10",
-     "c": 2520.3,
-     "v": 84641
+     "c": 2512.7,
+     "v": 1492468
+    },
+    {
+     "d": "2026-12-11",
+     "c": 2464.2,
+     "v": 1449936
     }
    ]
   },
@@ -4672,11 +4672,6 @@
    "cap": "Large",
    "screenerId": "3467",
    "prices": [
-    {
-     "d": "2026-08-12",
-     "c": 2987,
-     "v": 780314
-    },
     {
      "d": "2026-08-13",
      "c": 2990,
@@ -5084,8 +5079,13 @@
     },
     {
      "d": "2026-12-10",
-     "c": 3269,
-     "v": 26082
+     "c": 3245.7,
+     "v": 826824
+    },
+    {
+     "d": "2026-12-11",
+     "c": 3214,
+     "v": 167766
     }
    ]
   },
@@ -5096,11 +5096,6 @@
    "cap": "Large",
    "screenerId": "2478",
    "prices": [
-    {
-     "d": "2026-08-12",
-     "c": 1701.5,
-     "v": 1920399
-    },
     {
      "d": "2026-08-13",
      "c": 1696.1,
@@ -5508,8 +5503,13 @@
     },
     {
      "d": "2026-12-10",
-     "c": 1591,
-     "v": 60146
+     "c": 1599.8,
+     "v": 1943038
+    },
+    {
+     "d": "2026-12-11",
+     "c": 1593.2,
+     "v": 290069
     }
    ]
   },
@@ -5520,11 +5520,6 @@
    "cap": "Mid",
    "screenerId": "567",
    "prices": [
-    {
-     "d": "2026-08-12",
-     "c": 1205,
-     "v": 4816370
-    },
     {
      "d": "2026-08-13",
      "c": 1167.3,
@@ -5932,8 +5927,13 @@
     },
     {
      "d": "2026-12-10",
-     "c": 1230.3,
-     "v": 410682
+     "c": 1249,
+     "v": 2005210
+    },
+    {
+     "d": "2026-12-11",
+     "c": 1255.5,
+     "v": 815304
     }
    ]
   },
@@ -5944,11 +5944,6 @@
    "cap": "Mid",
    "screenerId": "1274653",
    "prices": [
-    {
-     "d": "2026-08-12",
-     "c": 9289,
-     "v": 305597
-    },
     {
      "d": "2026-08-13",
      "c": 9297,
@@ -6356,8 +6351,13 @@
     },
     {
      "d": "2026-12-10",
-     "c": 7553.5,
-     "v": 29281
+     "c": 7450,
+     "v": 447537
+    },
+    {
+     "d": "2026-12-11",
+     "c": 7310.5,
+     "v": 118573
     }
    ]
   },
@@ -6368,11 +6368,6 @@
    "cap": "Mid",
    "screenerId": "1274137",
    "prices": [
-    {
-     "d": "2026-08-12",
-     "c": 13800,
-     "v": 345037
-    },
     {
      "d": "2026-08-13",
      "c": 14035,
@@ -6780,8 +6775,13 @@
     },
     {
      "d": "2026-12-10",
-     "c": 12839,
-     "v": 37931
+     "c": 12550,
+     "v": 485410
+    },
+    {
+     "d": "2026-12-11",
+     "c": 12334,
+     "v": 225545
     }
    ]
   },
@@ -6792,11 +6792,6 @@
    "cap": "Mid",
    "screenerId": "3305",
    "prices": [
-    {
-     "d": "2026-08-12",
-     "c": 47.35,
-     "v": 44266172
-    },
     {
      "d": "2026-08-13",
      "c": 47.61,
@@ -7204,8 +7199,13 @@
     },
     {
      "d": "2026-12-10",
-     "c": 34.79,
-     "v": 2527087
+     "c": 34.39,
+     "v": 39378241
+    },
+    {
+     "d": "2026-12-11",
+     "c": 33.94,
+     "v": 21824319
     }
    ]
   },
@@ -7216,11 +7216,6 @@
    "cap": "Small",
    "screenerId": "1275358",
    "prices": [
-    {
-     "d": "2026-08-12",
-     "c": 3828,
-     "v": 1279716
-    },
     {
      "d": "2026-08-13",
      "c": 3760.5,
@@ -7628,13 +7623,122 @@
     },
     {
      "d": "2026-12-10",
-     "c": 2733.9,
-     "v": 39640
+     "c": 2720,
+     "v": 417536
+    },
+    {
+     "d": "2026-12-11",
+     "c": 2698.9,
+     "v": 238463
     }
    ]
   }
  ],
  "announcements": [
+  {
+   "id": "49725dba4bf9",
+   "symbol": "RELIANCE",
+   "company": "Reliance Industries",
+   "title": "Update To Disclosure Dated March 4, 2025 On The KG D6 - Gas Migration Claims Against Reliance Industries Limited (RIL) By Government Of India (Goi)",
+   "summary": "RIL to pay ₹16,371 crore settling KG D6 gas migration claims with GoI; two instalments by Apr 2027.",
+   "date": "2026-12-11T11:53:39+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6484253b-0cdd-4b16-9a52-2ae19f537b6e.pdf",
+   "category": "press_release",
+   "score": 30,
+   "tier": "routine",
+   "classifiedBy": "llm",
+   "reason": "Rules unsure; model offline — unranked"
+  },
+  {
+   "id": "4333acc86fed",
+   "symbol": "ICICIBANK",
+   "company": "ICICI Bank",
+   "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+   "summary": "ICICI Bank allots 265,199 equity shares of ₹2 each on Dec 11, 2026 under ESOS-2000.",
+   "date": "2026-12-11T10:48:10+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f97b5bec-4bf0-44fe-a941-722f16156e56.pdf",
+   "category": "unclassified",
+   "score": 8,
+   "tier": "routine",
+   "reason": "ESOP allotment — routine dilution, tiny",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "74f5e9c52bad",
+   "symbol": "ICICIBANK",
+   "company": "ICICI Bank",
+   "title": "Disclosure Under Regulation 30 Of The SEBI (LODR) Regulations, 2015",
+   "summary": "ICICI Bank IFSC unit prices USD 60 mn 5-year senior unsecured FRNs at SOFR+1.40%, maturing Dec 2031.",
+   "date": "2026-12-10T18:46:16+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=32af1bf4-c288-4a73-993e-afc0febb1d25.pdf",
+   "category": "press_release",
+   "score": 30,
+   "tier": "routine",
+   "classifiedBy": "llm",
+   "reason": "Rules unsure; model offline — unranked",
+   "related": [
+    {
+     "title": "Disclosure Under Regulation 30 Read With Para A Of Schedule III And Regulation 46(2) Of The SEBI (LODR) Regulations, 2015",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=56518bdb-da2c-4b4c-829d-20172368a8f2.pdf"
+    }
+   ]
+  },
+  {
+   "id": "7e5bbf2631aa",
+   "symbol": "ADANIENT",
+   "company": "Adani Enterprises",
+   "title": "Intimation In Relation To Early Closure Of The Public Issuance Of Non-Convertible Debentures",
+   "summary": "Adani Enterprises early-closes ₹1,000 crore NCD public issue on Dec 11, 2026, ahead of Dec 22 scheduled close.",
+   "date": "2026-12-10T14:54:58+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=41ee0742-1924-4f0e-9100-3f2a4c72f795.pdf",
+   "category": "fund_raise",
+   "score": 25,
+   "tier": "routine",
+   "reason": "Capital raise / return · only a notice of a future event · has a disclosed ₹ value",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "4c7b491cc017",
+   "symbol": "ASIANPAINT",
+   "company": "Asian Paints",
+   "title": "ESG Rating",
+   "summary": "CFC Finlease assigns Asian Paints ESG rating 75, 'Very Good' category, an improvement.",
+   "date": "2026-12-10T13:59:39+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=327959b6-1c78-4eac-aaac-a64c8a71ef84.pdf",
+   "category": "unclassified",
+   "score": 5,
+   "tier": "routine",
+   "reason": "Routine compliance paperwork",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "c68696064a85",
+   "symbol": "PIDILITIND",
+   "company": "Pidilite Industries",
+   "title": "Disclosure Under Regulation 30 Of SEBI (LODR) Regulations, 2015",
+   "summary": "Pidilite receives GST penalty of ₹2.08 Cr for FY21-FY26; order appealable, no material impact.",
+   "date": "2026-12-10T12:13:55+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0691074a-9d0c-4255-a893-3801af64153b.pdf",
+   "category": "litigation",
+   "score": 25,
+   "tier": "routine",
+   "reason": "Legal / regulatory action · immaterial: ₹2 Cr vs ₹1,62,037 Cr market cap",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "fb8b0a2f7266",
+   "symbol": "HDFCBANK",
+   "company": "HDFC Bank",
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "summary": "Newspaper publication confirming the dispatch of Postal Ballot Notice",
+   "date": "2026-12-10T12:05:27+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=118f949f-6550-42df-9214-a44214df2ba3.pdf",
+   "category": "unclassified",
+   "score": 5,
+   "tier": "routine",
+   "reason": "Routine compliance paperwork",
+   "classifiedBy": "rules"
+  },
   {
    "id": "3e358ed2d701",
    "symbol": "ZYDUSLIFE",
@@ -7702,20 +7806,6 @@
    "tier": "routine",
    "reason": "Postal ballot",
    "classifiedBy": "rules"
-  },
-  {
-   "id": "fea722ee68a8",
-   "symbol": "ICICIBANK",
-   "company": "ICICI Bank",
-   "title": "Disclosure Under Regulation 30 Read With Para A Of Schedule III And Regulation 46(2) Of The SEBI (LODR) Regulations, 2015",
-   "summary": "ICICI Bank to meet investors Dec 15 at Citi tour, Dec 16 at Goldman Sachs virtual corporate day.",
-   "date": "2026-12-09T15:29:46+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=56518bdb-da2c-4b4c-829d-20172368a8f2.pdf",
-   "category": "press_release",
-   "score": 30,
-   "tier": "routine",
-   "classifiedBy": "llm",
-   "reason": "Rules unsure; model offline — unranked"
   },
   {
    "id": "1e05540cfafd",
@@ -8532,10 +8622,6 @@
     {
      "title": "Announcement under Regulation 30 (LODR)-Investor Presentation",
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f5876333-cc21-4ae5-9c33-cc08d62aa1f5.pdf"
-    },
-    {
-     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=59854c76-de00-4260-845d-4dec60857bab.pdf"
     }
    ]
   },
@@ -9128,10 +9214,6 @@
     {
      "title": "Update On Institutional Investors'' Meeting - JM Financial India Conference",
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=eadec632-3d3c-49bd-8f85-6d26d79a4332.pdf"
-    },
-    {
-     "title": "Update On Institutional Investors'' Meeting - CLSA India Forum",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c3e0b430-7329-4925-8c6f-a9a1967bc0f9.pdf"
     }
    ]
   },
@@ -9793,8 +9875,8 @@
   }
  ],
  "stats": {
-  "total": 22,
-  "byRules": 17,
+  "total": 23,
+  "byRules": 18,
   "byLlm": 5
  }
 }
