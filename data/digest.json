@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T10:48:12.420Z",
+ "generatedAt": "2026-12-16T06:32:12.111Z",
  "holdings": [
   {
    "symbol": "RELIANCE",
@@ -8,16 +8,6 @@
    "cap": "Large",
    "screenerId": "2726",
    "prices": [
-    {
-     "d": "2026-08-14",
-     "c": 1310,
-     "v": 10843167
-    },
-    {
-     "d": "2026-08-17",
-     "c": 1316,
-     "v": 13766096
-    },
     {
      "d": "2026-08-18",
      "c": 1322,
@@ -417,6 +407,21 @@
      "d": "2026-12-11",
      "c": 1284.7,
      "v": 14185543
+    },
+    {
+     "d": "2026-12-14",
+     "c": 1283.7,
+     "v": 8721066
+    },
+    {
+     "d": "2026-12-15",
+     "c": 1271,
+     "v": 16131194
+    },
+    {
+     "d": "2026-12-16",
+     "c": 1256.3,
+     "v": 5113250
     }
    ]
   },
@@ -427,11 +432,6 @@
    "cap": "Large",
    "screenerId": "1298",
    "prices": [
-    {
-     "d": "2026-08-17",
-     "c": 729,
-     "v": 16490857
-    },
     {
      "d": "2026-08-18",
      "c": 723,
@@ -841,6 +841,11 @@
      "d": "2026-12-15",
      "c": 874.2,
      "v": 33296936
+    },
+    {
+     "d": "2026-12-16",
+     "c": 873.3,
+     "v": 6076514
     }
    ]
   },
@@ -851,11 +856,6 @@
    "cap": "Large",
    "screenerId": "1384",
    "prices": [
-    {
-     "d": "2026-08-17",
-     "c": 1415.3,
-     "v": 5825837
-    },
     {
      "d": "2026-08-18",
      "c": 1412,
@@ -1265,6 +1265,11 @@
      "d": "2026-12-15",
      "c": 1667.5,
      "v": 13779118
+    },
+    {
+     "d": "2026-12-16",
+     "c": 1651.3,
+     "v": 2890830
     }
    ]
   },
@@ -1275,11 +1280,6 @@
    "cap": "Large",
    "screenerId": "467",
    "prices": [
-    {
-     "d": "2026-08-17",
-     "c": 1969.3,
-     "v": 5691048
-    },
     {
      "d": "2026-08-18",
      "c": 1934.2,
@@ -1689,6 +1689,11 @@
      "d": "2026-12-15",
      "c": 2021.2,
      "v": 6347586
+    },
+    {
+     "d": "2026-12-16",
+     "c": 2018.3,
+     "v": 1148805
     }
    ]
   },
@@ -1699,11 +1704,6 @@
    "cap": "Large",
    "screenerId": "1489",
    "prices": [
-    {
-     "d": "2026-08-17",
-     "c": 1139.9,
-     "v": 5994639
-    },
     {
      "d": "2026-08-18",
      "c": 1115,
@@ -2113,6 +2113,11 @@
      "d": "2026-12-15",
      "c": 1164.1,
      "v": 8944058
+    },
+    {
+     "d": "2026-12-16",
+     "c": 1125,
+     "v": 5089426
     }
    ]
   },
@@ -2123,11 +2128,6 @@
    "cap": "Large",
    "screenerId": "1870",
    "prices": [
-    {
-     "d": "2026-08-17",
-     "c": 4086.7,
-     "v": 1167485
-    },
     {
      "d": "2026-08-18",
      "c": 4064.3,
@@ -2537,6 +2537,11 @@
      "d": "2026-12-15",
      "c": 4261,
      "v": 3411328
+    },
+    {
+     "d": "2026-12-16",
+     "c": 4354,
+     "v": 2221456
     }
    ]
   },
@@ -2547,11 +2552,6 @@
    "cap": "Large",
    "screenerId": "1552",
    "prices": [
-    {
-     "d": "2026-08-17",
-     "c": 273.05,
-     "v": 13237991
-    },
     {
      "d": "2026-08-18",
      "c": 270,
@@ -2961,6 +2961,11 @@
      "d": "2026-12-15",
      "c": 299.1,
      "v": 12847941
+    },
+    {
+     "d": "2026-12-16",
+     "c": 299.6,
+     "v": 4164302
     }
    ]
   },
@@ -2971,11 +2976,6 @@
    "cap": "Large",
    "screenerId": "3245",
    "prices": [
-    {
-     "d": "2026-08-17",
-     "c": 1882,
-     "v": 2359486
-    },
     {
      "d": "2026-08-18",
      "c": 1875.1,
@@ -3385,6 +3385,11 @@
      "d": "2026-12-15",
      "c": 2042.6,
      "v": 4620313
+    },
+    {
+     "d": "2026-12-16",
+     "c": 2063.1,
+     "v": 2241082
     }
    ]
   },
@@ -3395,11 +3400,6 @@
    "cap": "Large",
    "screenerId": "295",
    "prices": [
-    {
-     "d": "2026-08-17",
-     "c": 2687.5,
-     "v": 332592
-    },
     {
      "d": "2026-08-18",
      "c": 2628.4,
@@ -3809,6 +3809,11 @@
      "d": "2026-12-15",
      "c": 2611.2,
      "v": 533298
+    },
+    {
+     "d": "2026-12-16",
+     "c": 2617.5,
+     "v": 206660
     }
    ]
   },
@@ -3819,11 +3824,6 @@
    "cap": "Large",
    "screenerId": "3373",
    "prices": [
-    {
-     "d": "2026-08-17",
-     "c": 186,
-     "v": 17066904
-    },
     {
      "d": "2026-08-18",
      "c": 185.5,
@@ -4233,6 +4233,11 @@
      "d": "2026-12-15",
      "c": 160,
      "v": 19806620
+    },
+    {
+     "d": "2026-12-16",
+     "c": 161.76,
+     "v": 17025012
     }
    ]
   },
@@ -4243,11 +4248,6 @@
    "cap": "Large",
    "screenerId": "56",
    "prices": [
-    {
-     "d": "2026-08-17",
-     "c": 3007.3,
-     "v": 1001294
-    },
     {
      "d": "2026-08-18",
      "c": 3002.5,
@@ -4657,6 +4657,11 @@
      "d": "2026-12-15",
      "c": 2444.7,
      "v": 1377447
+    },
+    {
+     "d": "2026-12-16",
+     "c": 2433.2,
+     "v": 745399
     }
    ]
   },
@@ -4667,11 +4672,6 @@
    "cap": "Large",
    "screenerId": "3467",
    "prices": [
-    {
-     "d": "2026-08-17",
-     "c": 2946,
-     "v": 720717
-    },
     {
      "d": "2026-08-18",
      "c": 2942.1,
@@ -5081,6 +5081,11 @@
      "d": "2026-12-15",
      "c": 3204.2,
      "v": 821194
+    },
+    {
+     "d": "2026-12-16",
+     "c": 3124.4,
+     "v": 625999
     }
    ]
   },
@@ -5091,11 +5096,6 @@
    "cap": "Large",
    "screenerId": "2478",
    "prices": [
-    {
-     "d": "2026-08-17",
-     "c": 1669,
-     "v": 808573
-    },
     {
      "d": "2026-08-18",
      "c": 1674,
@@ -5505,6 +5505,11 @@
      "d": "2026-12-15",
      "c": 1636,
      "v": 691103
+    },
+    {
+     "d": "2026-12-16",
+     "c": 1633.7,
+     "v": 317640
     }
    ]
   },
@@ -5515,11 +5520,6 @@
    "cap": "Mid",
    "screenerId": "567",
    "prices": [
-    {
-     "d": "2026-08-17",
-     "c": 1131.5,
-     "v": 2025807
-    },
     {
      "d": "2026-08-18",
      "c": 1115.6,
@@ -5929,6 +5929,11 @@
      "d": "2026-12-15",
      "c": 1264.5,
      "v": 683800
+    },
+    {
+     "d": "2026-12-16",
+     "c": 1259.9,
+     "v": 344468
     }
    ]
   },
@@ -5939,11 +5944,6 @@
    "cap": "Mid",
    "screenerId": "1274653",
    "prices": [
-    {
-     "d": "2026-08-17",
-     "c": 9370,
-     "v": 253528
-    },
     {
      "d": "2026-08-18",
      "c": 9139,
@@ -6353,6 +6353,11 @@
      "d": "2026-12-15",
      "c": 7458,
      "v": 288077
+    },
+    {
+     "d": "2026-12-16",
+     "c": 7487.5,
+     "v": 89951
     }
    ]
   },
@@ -6363,11 +6368,6 @@
    "cap": "Mid",
    "screenerId": "1274137",
    "prices": [
-    {
-     "d": "2026-08-17",
-     "c": 14025,
-     "v": 209793
-    },
     {
      "d": "2026-08-18",
      "c": 14150,
@@ -6777,6 +6777,11 @@
      "d": "2026-12-15",
      "c": 12605,
      "v": 315239
+    },
+    {
+     "d": "2026-12-16",
+     "c": 12594,
+     "v": 90977
     }
    ]
   },
@@ -6787,11 +6792,6 @@
    "cap": "Mid",
    "screenerId": "3305",
    "prices": [
-    {
-     "d": "2026-08-17",
-     "c": 49,
-     "v": 88018317
-    },
     {
      "d": "2026-08-18",
      "c": 47.78,
@@ -7201,6 +7201,11 @@
      "d": "2026-12-15",
      "c": 33.9,
      "v": 58134879
+    },
+    {
+     "d": "2026-12-16",
+     "c": 34.19,
+     "v": 27252893
     }
    ]
   },
@@ -7211,11 +7216,6 @@
    "cap": "Small",
    "screenerId": "1275358",
    "prices": [
-    {
-     "d": "2026-08-17",
-     "c": 3651,
-     "v": 683583
-    },
     {
      "d": "2026-08-18",
      "c": 3644.1,
@@ -7625,11 +7625,98 @@
      "d": "2026-12-15",
      "c": 2622,
      "v": 578927
+    },
+    {
+     "d": "2026-12-16",
+     "c": 2606.1,
+     "v": 215207
     }
    ]
   }
  ],
  "announcements": [
+  {
+   "id": "064bd4c1b422",
+   "symbol": "LT",
+   "company": "Larsen & Toubro",
+   "title": "Announcement under Regulation 30 (LODR)-Diversification / Disinvestment",
+   "summary": "L&T completes sale of entire L&T Metro Rail (Hyderabad) stake to HMRL on Dec 15, 2026; unit ceases subsidiary.",
+   "date": "2026-12-15T21:35:43+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5c03ca32-5a45-4470-ac15-eab1b68b8dff.pdf",
+   "category": "mna",
+   "score": 75,
+   "tier": "critical",
+   "reason": "M&A / corporate restructuring",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "b1edcae04158",
+   "symbol": "ICICIBANK",
+   "company": "ICICI Bank",
+   "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
+   "summary": "Moody’s assigned first-time Baa3.xg XG issuer rating to ICICI Bank on Dec 15, 2026.",
+   "date": "2026-12-15T21:32:47+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f71505ff-2016-4e86-acd6-5a78d1d03a54.pdf",
+   "category": "credit_rating",
+   "score": 35,
+   "tier": "notable",
+   "reason": "Credit rating action",
+   "classifiedBy": "rules",
+   "related": [
+    {
+     "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=34686a4a-1450-44bb-981e-9b326c5ec7eb.pdf"
+    }
+   ]
+  },
+  {
+   "id": "36c4f640f020",
+   "symbol": "POLYCAB",
+   "company": "Polycab India",
+   "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
+   "summary": "Polycab schedules investor meets Dec 18-21, 2026 with Polymer Capital, Edmond de Rothschild, Amsec, Ambit Capital.",
+   "date": "2026-12-15T19:38:24+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f79481d5-58fe-4e4b-95d5-aed5c93a8de7.pdf",
+   "category": "investor_meetings",
+   "score": 0,
+   "tier": "routine",
+   "reason": "Investor meeting / deck · only a notice of a future event",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "353bb5db2225",
+   "symbol": "SUNPHARMA",
+   "company": "Sun Pharma",
+   "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
+   "summary": "S&P assigns BBB+/Stable long-term issuer ratings to Sun Pharma and Sun Pharma GTC post-Organon acquisition.",
+   "date": "2026-12-15T17:54:55+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5aa2dd6c-5158-4793-8af2-e91c530d03c2.pdf",
+   "category": "credit_rating",
+   "score": 35,
+   "tier": "notable",
+   "reason": "Credit rating action",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "3a0046f1df53",
+   "symbol": "HDFCBANK",
+   "company": "HDFC Bank",
+   "title": "Announcement under Regulation 30 (LODR)-Change in Directorate",
+   "summary": "HDFC Bank appoints Bharat Anand, Anshula Kant, Shanti Lal Jain as independent directors for four years.",
+   "date": "2026-12-15T17:43:35+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cd719304-3f1f-455b-9976-63202256a92b.pdf",
+   "category": "management_change",
+   "score": 45,
+   "tier": "notable",
+   "reason": "Change at the top · board seat, non-executive",
+   "classifiedBy": "rules",
+   "related": [
+    {
+     "title": "Announcement under Regulation 30 (LODR)-Change in Management",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=84272419-aaf1-4ace-9e10-73bcf80d806d.pdf"
+    }
+   ]
+  },
   {
    "id": "6996f0a73f2f",
    "symbol": "DIXON",
@@ -7743,20 +7830,6 @@
    "reason": "Rules unsure; model offline — unranked"
   },
   {
-   "id": "195b3d4341dd",
-   "symbol": "HDFCBANK",
-   "company": "HDFC Bank",
-   "title": "Announcement under Regulation 30 (LODR)-Change in Management",
-   "summary": "N. Srinivasan to succeed Gourab Roy as Group Head – Operations, ATM and Administration from January 1, 2027.",
-   "date": "2026-12-14T20:02:53+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=84272419-aaf1-4ace-9e10-73bcf80d806d.pdf",
-   "category": "management_change",
-   "score": 35,
-   "tier": "notable",
-   "reason": "Change at the top · below CXO",
-   "classifiedBy": "rules"
-  },
-  {
    "id": "5c85085beaed",
    "symbol": "HDFCBANK",
    "company": "HDFC Bank",
@@ -7838,7 +7911,13 @@
    "score": 30,
    "tier": "routine",
    "classifiedBy": "llm",
-   "reason": "Rules unsure; model offline — unranked"
+   "reason": "Rules unsure; model offline — unranked",
+   "related": [
+    {
+     "title": "Update To Disclosure Dated March 4, 2025 On The KG D6 - Gas Migration Claims Against Reliance Industries Limited (RIL) By Government Of India (Goi)",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=6484253b-0cdd-4b16-9a52-2ae19f537b6e.pdf"
+    }
+   ]
   },
   {
    "id": "4333acc86fed",
@@ -7866,13 +7945,7 @@
    "score": 30,
    "tier": "routine",
    "classifiedBy": "llm",
-   "reason": "Rules unsure; model offline — unranked",
-   "related": [
-    {
-     "title": "Disclosure Under Regulation 30 Read With Para A Of Schedule III And Regulation 46(2) Of The SEBI (LODR) Regulations, 2015",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=56518bdb-da2c-4b4c-829d-20172368a8f2.pdf"
-    }
-   ]
+   "reason": "Rules unsure; model offline — unranked"
   },
   {
    "id": "7e5bbf2631aa",
@@ -9613,48 +9686,6 @@
    "tier": "routine",
    "classifiedBy": "llm",
    "reason": "Rules unsure; model offline — unranked"
-  },
-  {
-   "id": "f7ba9968610e",
-   "symbol": "POLYCAB",
-   "company": "Polycab India",
-   "title": "Announcement Under Regulation 30 (LODR) - Analyst(S) / Investor(S) Meet - Intimation",
-   "summary": "Polycab India schedules investor meetings with GIC and BNP Paribas on November 20, 2026.",
-   "date": "2026-11-16T11:25:15+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a5d2906c-bc39-4fc9-8d6c-821f2f1c8789.pdf",
-   "category": "investor_meetings",
-   "score": 0,
-   "tier": "routine",
-   "reason": "Investor meeting / deck · only a notice of a future event",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "c09e552e587b",
-   "symbol": "ICICIBANK",
-   "company": "ICICI Bank",
-   "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
-   "summary": "Allotment of 3,271,754 equity shares at FV Rs. 2 each under ICICI Bank employees Stock Option Scheme 2000.",
-   "date": "2026-11-16T10:09:56+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=9fb8687a-b17e-425c-945c-ec6d4c76ef06.pdf",
-   "category": "unclassified",
-   "score": 8,
-   "tier": "routine",
-   "reason": "ESOP allotment — routine dilution, tiny",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "18d885fc4d86",
-   "symbol": "KAYNES",
-   "company": "Kaynes Technology",
-   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
-   "summary": "Kaynes reported H1 FY27 revenue of Rs 18,987 million, 18% YoY growth; order book reached Rs 106,252 million.",
-   "date": "2026-11-15T22:02:13+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5d3cc848-ab80-4a55-b037-cff08c325ac1.pdf",
-   "category": "press_release",
-   "score": 50,
-   "tier": "notable",
-   "reason": "Company news · ₹10,625 Cr ≈ 53.0% of market cap",
-   "classifiedBy": "rules"
   }
  ],
  "cost": [
@@ -9754,8 +9785,8 @@
   }
  ],
  "stats": {
-  "total": 25,
-  "byRules": 19,
-  "byLlm": 6
+  "total": 20,
+  "byRules": 17,
+  "byLlm": 3
  }
 }
