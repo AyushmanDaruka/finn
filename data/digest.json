@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-16T21:42:26.496Z",
+ "generatedAt": "2026-12-17T18:24:28.263Z",
  "holdings": [
   {
    "symbol": "RELIANCE",
@@ -417,6 +417,11 @@
      "d": "2026-12-16",
      "c": 1240,
      "v": 12067211
+    },
+    {
+     "d": "2026-12-17",
+     "c": 1244,
+     "v": 19152337
     }
    ]
   },
@@ -836,6 +841,11 @@
      "d": "2026-12-16",
      "c": 879,
      "v": 18973968
+    },
+    {
+     "d": "2026-12-17",
+     "c": 877.5,
+     "v": 30118484
     }
    ]
   },
@@ -1255,6 +1265,11 @@
      "d": "2026-12-16",
      "c": 1633.3,
      "v": 8282775
+    },
+    {
+     "d": "2026-12-17",
+     "c": 1659.5,
+     "v": 14724262
     }
    ]
   },
@@ -1674,6 +1689,11 @@
      "d": "2026-12-16",
      "c": 2020.8,
      "v": 3206438
+    },
+    {
+     "d": "2026-12-17",
+     "c": 2038,
+     "v": 3843394
     }
    ]
   },
@@ -2093,6 +2113,11 @@
      "d": "2026-12-16",
      "c": 1127.8,
      "v": 12394587
+    },
+    {
+     "d": "2026-12-17",
+     "c": 1095.2,
+     "v": 10475481
     }
    ]
   },
@@ -2512,6 +2537,11 @@
      "d": "2026-12-16",
      "c": 4290,
      "v": 4032070
+    },
+    {
+     "d": "2026-12-17",
+     "c": 4290,
+     "v": 1542602
     }
    ]
   },
@@ -2931,6 +2961,11 @@
      "d": "2026-12-16",
      "c": 298.7,
      "v": 10059939
+    },
+    {
+     "d": "2026-12-17",
+     "c": 304.4,
+     "v": 24240216
     }
    ]
   },
@@ -3350,6 +3385,11 @@
      "d": "2026-12-16",
      "c": 2084.3,
      "v": 4820610
+    },
+    {
+     "d": "2026-12-17",
+     "c": 2075,
+     "v": 3297740
     }
    ]
   },
@@ -3769,6 +3809,11 @@
      "d": "2026-12-16",
      "c": 2583.3,
      "v": 670669
+    },
+    {
+     "d": "2026-12-17",
+     "c": 2559.4,
+     "v": 442861
     }
    ]
   },
@@ -4188,6 +4233,11 @@
      "d": "2026-12-16",
      "c": 162.26,
      "v": 26357699
+    },
+    {
+     "d": "2026-12-17",
+     "c": 162.11,
+     "v": 15680695
     }
    ]
   },
@@ -4607,6 +4657,11 @@
      "d": "2026-12-16",
      "c": 2423.9,
      "v": 1356654
+    },
+    {
+     "d": "2026-12-17",
+     "c": 2401.7,
+     "v": 1363479
     }
    ]
   },
@@ -5026,6 +5081,11 @@
      "d": "2026-12-16",
      "c": 3155.3,
      "v": 1333879
+    },
+    {
+     "d": "2026-12-17",
+     "c": 3221,
+     "v": 1120172
     }
    ]
   },
@@ -5445,6 +5505,11 @@
      "d": "2026-12-16",
      "c": 1628.1,
      "v": 1005602
+    },
+    {
+     "d": "2026-12-17",
+     "c": 1600.7,
+     "v": 607513
     }
    ]
   },
@@ -5864,6 +5929,11 @@
      "d": "2026-12-16",
      "c": 1253.2,
      "v": 582454
+    },
+    {
+     "d": "2026-12-17",
+     "c": 1333.5,
+     "v": 5987618
     }
    ]
   },
@@ -6283,6 +6353,11 @@
      "d": "2026-12-16",
      "c": 7408,
      "v": 219456
+    },
+    {
+     "d": "2026-12-17",
+     "c": 7431.5,
+     "v": 232616
     }
    ]
   },
@@ -6702,6 +6777,11 @@
      "d": "2026-12-16",
      "c": 12507,
      "v": 199770
+    },
+    {
+     "d": "2026-12-17",
+     "c": 12680,
+     "v": 257564
     }
    ]
   },
@@ -7121,6 +7201,11 @@
      "d": "2026-12-16",
      "c": 33.75,
      "v": 48087203
+    },
+    {
+     "d": "2026-12-17",
+     "c": 33.92,
+     "v": 36149110
     }
    ]
   },
@@ -7540,11 +7625,190 @@
      "d": "2026-12-16",
      "c": 2605,
      "v": 417779
+    },
+    {
+     "d": "2026-12-17",
+     "c": 2595.9,
+     "v": 671630
     }
    ]
   }
  ],
  "announcements": [
+  {
+   "id": "8ddf91a9ec25",
+   "symbol": "ICICIBANK",
+   "company": "ICICI Bank",
+   "title": "Disclosure Under Regulation 30 Of The SEBI (LODR) Regulations, 2015",
+   "summary": "ICICI Bank IFSC unit completes USD 60 million senior unsecured floating rate notes issuance under USD 7.5 billion GMTN programme.",
+   "date": "2026-12-17T22:30:19+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c38177f0-c55f-452f-a5cc-b56502a001cf.pdf",
+   "category": "press_release",
+   "score": 30,
+   "tier": "routine",
+   "classifiedBy": "llm",
+   "reason": "Rules unsure; model offline — unranked",
+   "related": [
+    {
+     "title": "Disclosure Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 (SEBI Listing Regulations)",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d0fa24be-248f-4fad-ac9f-3ee484ed2f48.pdf"
+    }
+   ]
+  },
+  {
+   "id": "d5050d0794b8",
+   "symbol": "TATASTEEL",
+   "company": "Tata Steel",
+   "title": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement",
+   "summary": "NCLT Cuttack approves amalgamation of Neelachal Ispat Nigam with Tata Steel, effective October 1, 2025.",
+   "date": "2026-12-17T19:50:15+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e16029b6-063a-4c2c-8317-2c6e854c09b5.pdf",
+   "category": "mna",
+   "score": 75,
+   "tier": "critical",
+   "reason": "M&A / corporate restructuring",
+   "classifiedBy": "rules",
+   "related": [
+    {
+     "title": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e2e62e61-8519-449b-87d0-cc6cdec7fa71.pdf"
+    }
+   ]
+  },
+  {
+   "id": "c39c2e86bca8",
+   "symbol": "PIDILITIND",
+   "company": "Pidilite Industries",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+   "summary": "Pidilite to meet Balyasny AM on 28 December 2026 in a virtual analyst/investor meeting.",
+   "date": "2026-12-17T17:04:14+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e76b6843-cba8-4776-9e4e-9b5d53a6bc1f.pdf",
+   "category": "investor_meetings",
+   "score": 0,
+   "tier": "routine",
+   "reason": "Investor meeting / deck · only a notice of a future event",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "27f709a29d21",
+   "symbol": "HDFCBANK",
+   "company": "HDFC Bank",
+   "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+   "summary": "HDFC Bank allotted 12,96,876 equity shares under ESOP/RSU on Dec 17, 2026; paid-up capital rises to 15,43,63,15,142 shares.",
+   "date": "2026-12-17T14:16:58+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=92de06fc-76e4-4cd1-834c-4d9f5a27477d.pdf",
+   "category": "unclassified",
+   "score": 8,
+   "tier": "routine",
+   "reason": "ESOP allotment — routine dilution, tiny",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "7fd6b70c5561",
+   "symbol": "LT",
+   "company": "Larsen & Toubro",
+   "title": "Intimation Regarding The Sad Demise Of Shri A. M. Naik, Chairman Emeritus",
+   "summary": "L&T announces demise of Chairman Emeritus A.M. Naik on December 16, 2026.",
+   "date": "2026-12-17T14:03:20+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d31dcc6a-4db3-4396-9049-13cb058b52ea.pdf",
+   "category": "press_release",
+   "score": 30,
+   "tier": "routine",
+   "classifiedBy": "llm",
+   "reason": "Rules unsure; model offline — unranked",
+   "related": [
+    {
+     "title": "Execution Of Shareholders'' Agreement And Share Subscription Agreement By Vyoma.AI Limited And Its Subsidiary, LTN Compute Private Limited, With NVIDIA Corporation And Allotment Of Shares Subscribed",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c0ed16f4-ded9-4783-b6b9-5875ff85d05b.pdf"
+    }
+   ]
+  },
+  {
+   "id": "e5eef919b9f0",
+   "symbol": "DIXON",
+   "company": "Dixon Technologies",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+   "summary": "Dixon held one-on-one investor meetings with Nippon Asset Management and Hudson Bay Capital on Dec 16-17; no UPSI shared.",
+   "date": "2026-12-17T13:51:30+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7115b5a5-ae46-410f-b8c0-9d8e2dc1b7e6.pdf",
+   "category": "investor_meetings",
+   "score": 15,
+   "tier": "routine",
+   "reason": "Investor meeting / deck",
+   "classifiedBy": "rules",
+   "related": [
+    {
+     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=581fe59a-8b3c-4287-a084-e0130ecdbaf1.pdf"
+    },
+    {
+     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f19d15f3-fa93-4154-9a2a-695ad99ce91e.pdf"
+    }
+   ]
+  },
+  {
+   "id": "282c47670ed9",
+   "symbol": "ZYDUSLIFE",
+   "company": "Zydus Lifesciences",
+   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "summary": "Health Canada accepts review of Zydus-Formycon FYB206 Keytruda biosimilar; decision expected Q4 2027.",
+   "date": "2026-12-17T13:00:38+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d58fa1ba-d77d-4978-b820-d2f1750b893d.pdf",
+   "category": "press_release",
+   "score": 30,
+   "tier": "routine",
+   "classifiedBy": "llm",
+   "reason": "Rules unsure; model offline — unranked",
+   "related": [
+    {
+     "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=584f59ba-82d7-4a85-ba2b-f790ebf554a4.pdf"
+    }
+   ]
+  },
+  {
+   "id": "14d2edeb9205",
+   "symbol": "ITC",
+   "company": "ITC",
+   "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+   "summary": "ITC allotted 2,71,500 ₹1 shares on 17 Dec 2026 under ESOP schemes.",
+   "date": "2026-12-17T11:53:11+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b456988a-2e0c-46c0-9f8e-3a0d4c7e90ff.pdf",
+   "category": "unclassified",
+   "score": 8,
+   "tier": "routine",
+   "reason": "ESOP allotment — routine dilution, tiny",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "b9d290a68dd6",
+   "symbol": "TRENT",
+   "company": "Trent",
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "summary": "Newspaper Publication confirming the dispatch of Postal Ballot Notice",
+   "date": "2026-12-17T11:07:38+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5c78b9e7-fda7-4111-813f-e2f313e50f76.pdf",
+   "category": "unclassified",
+   "score": 5,
+   "tier": "routine",
+   "reason": "Routine compliance paperwork",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "b2eecaecc4ce",
+   "symbol": "RELIANCE",
+   "company": "Reliance Industries",
+   "title": "Media Release",
+   "summary": "Reliance, ONGC Videsh, Repsol sign PDVSA pact for Carabobo 1; target 210,000 bopd from ~7,000.",
+   "date": "2026-12-17T08:22:39+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d0a81007-1fa1-4de0-a5ef-205d5e79194f.pdf",
+   "category": "press_release",
+   "score": 30,
+   "tier": "routine",
+   "classifiedBy": "llm",
+   "reason": "Rules unsure; model offline — unranked"
+  },
   {
    "id": "6005c36333cf",
    "symbol": "POLYCAB",
@@ -7626,26 +7890,6 @@
    "tier": "routine",
    "reason": "Postal ballot",
    "classifiedBy": "rules"
-  },
-  {
-   "id": "36e54fc5e5ff",
-   "symbol": "DIXON",
-   "company": "Dixon Technologies",
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-   "summary": "Dixon met Axis Max Life Insurance on 15 Dec 2026; no UPSI shared.",
-   "date": "2026-12-16T14:12:24+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=581fe59a-8b3c-4287-a084-e0130ecdbaf1.pdf",
-   "category": "investor_meetings",
-   "score": 15,
-   "tier": "routine",
-   "reason": "Investor meeting / deck",
-   "classifiedBy": "rules",
-   "related": [
-    {
-     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f19d15f3-fa93-4154-9a2a-695ad99ce91e.pdf"
-    }
-   ]
   },
   {
    "id": "064bd4c1b422",
@@ -7770,34 +8014,6 @@
    "tier": "routine",
    "reason": "ESOP allotment — routine dilution, tiny",
    "classifiedBy": "rules"
-  },
-  {
-   "id": "a03d6a830a81",
-   "symbol": "TATASTEEL",
-   "company": "Tata Steel",
-   "title": "Announcement under Regulation 30 (LODR)-Scheme of Arrangement",
-   "summary": "NCLT Cuttack Bench approves Tata Steel–Neelachal Ispat Nigam amalgamation scheme on Dec 14, 2026.",
-   "date": "2026-12-14T21:28:33+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=e2e62e61-8519-449b-87d0-cc6cdec7fa71.pdf",
-   "category": "mna",
-   "score": 75,
-   "tier": "critical",
-   "reason": "M&A / corporate restructuring",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "bc4943aa68a5",
-   "symbol": "LT",
-   "company": "Larsen & Toubro",
-   "title": "Execution Of Shareholders'' Agreement And Share Subscription Agreement By Vyoma.AI Limited And Its Subsidiary, LTN Compute Private Limited, With NVIDIA Corporation And Allotment Of Shares Subscribed",
-   "summary": "NVIDIA invests ₹218.60 Cr in L&T's LTN Compute for 14.04%; Vyoma holds 85.96%.",
-   "date": "2026-12-14T20:17:14+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c0ed16f4-ded9-4783-b6b9-5875ff85d05b.pdf",
-   "category": "press_release",
-   "score": 30,
-   "tier": "routine",
-   "classifiedBy": "llm",
-   "reason": "Rules unsure; model offline — unranked"
   },
   {
    "id": "5c85085beaed",
@@ -8005,13 +8221,7 @@
    "score": 75,
    "tier": "critical",
    "reason": "M&A / corporate restructuring",
-   "classifiedBy": "rules",
-   "related": [
-    {
-     "title": "Execution Of Joint Venture Agreement Between L&T Energy Green Tech Limited And Panipat Green Hydrogen Private Limited, Its Subsidiary, With Torrent Power Limited",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=ffbb3dc5-3ba1-4037-b199-36181cc9c410.pdf"
-    }
-   ]
+   "classifiedBy": "rules"
   },
   {
    "id": "4fb2eec07cac",
@@ -9504,62 +9714,6 @@
    "tier": "routine",
    "reason": "ESOP allotment — routine dilution, tiny",
    "classifiedBy": "rules"
-  },
-  {
-   "id": "9c270fa37cbd",
-   "symbol": "ADANIENT",
-   "company": "Adani Enterprises",
-   "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
-   "summary": "ICRA upgraded Adani Enterprises’ ratings on ₹16,505 crore and ₹4,000 crore facilities on 17 Nov 2026.",
-   "date": "2026-11-17T18:00:36+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7476f9a2-d6bb-4af1-ab1e-988b51c4fc49.pdf",
-   "category": "credit_rating",
-   "score": 50,
-   "tier": "notable",
-   "reason": "Credit rating action · upgrade",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "9ba1320e80dc",
-   "symbol": "HDFCBANK",
-   "company": "HDFC Bank",
-   "title": "Grant Of Stock Options And Restricted Stock Units Under ESOP/RSU Scheme",
-   "summary": "HDFC Bank granted 1,86,031 stock options and 41,377 RSUs on November 17, 2026.",
-   "date": "2026-11-17T15:47:31+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5f857401-ae59-416d-9fa3-95705fa2e4d0.pdf",
-   "category": "unclassified",
-   "score": 8,
-   "tier": "routine",
-   "reason": "ESOP allotment — routine dilution, tiny",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "fd55fb004493",
-   "symbol": "TRENT",
-   "company": "Trent",
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "summary": "Intimation of schedule of Analyst / Institutional Investors Meetings",
-   "date": "2026-11-17T14:06:38+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=68f10113-f839-4891-994e-312e5df5ebf0.pdf",
-   "category": "investor_meetings",
-   "score": 0,
-   "tier": "routine",
-   "reason": "Investor meeting / deck · only a notice of a future event",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "2cf750e8c777",
-   "symbol": "HDFCBANK",
-   "company": "HDFC Bank",
-   "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
-   "summary": "Allotment of 14,12,278 equity shares pursuant to the exercise of ESOP/RSU.",
-   "date": "2026-11-17T13:54:37+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3c252309-6a76-41db-b704-e8c0e51c8d14.pdf",
-   "category": "unclassified",
-   "score": 8,
-   "tier": "routine",
-   "reason": "ESOP allotment — routine dilution, tiny",
-   "classifiedBy": "rules"
   }
  ],
  "cost": [
@@ -9659,8 +9813,8 @@
   }
  ],
  "stats": {
-  "total": 20,
-  "byRules": 17,
-  "byLlm": 3
+  "total": 27,
+  "byRules": 18,
+  "byLlm": 9
  }
 }
