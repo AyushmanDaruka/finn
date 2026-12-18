@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T18:24:28.263Z",
+ "generatedAt": "2026-12-18T18:05:58.513Z",
  "holdings": [
   {
    "symbol": "RELIANCE",
@@ -8,11 +8,6 @@
    "cap": "Large",
    "screenerId": "2726",
    "prices": [
-    {
-     "d": "2026-08-19",
-     "c": 1311,
-     "v": 8061418
-    },
     {
      "d": "2026-08-20",
      "c": 1313.2,
@@ -422,6 +417,11 @@
      "d": "2026-12-17",
      "c": 1244,
      "v": 19152337
+    },
+    {
+     "d": "2026-12-18",
+     "c": 1246,
+     "v": 14694409
     }
    ]
   },
@@ -432,11 +432,6 @@
    "cap": "Large",
    "screenerId": "1298",
    "prices": [
-    {
-     "d": "2026-08-19",
-     "c": 720,
-     "v": 22669548
-    },
     {
      "d": "2026-08-20",
      "c": 725.05,
@@ -846,6 +841,11 @@
      "d": "2026-12-17",
      "c": 877.5,
      "v": 30118484
+    },
+    {
+     "d": "2026-12-18",
+     "c": 876.45,
+     "v": 24788099
     }
    ]
   },
@@ -856,11 +856,6 @@
    "cap": "Large",
    "screenerId": "1384",
    "prices": [
-    {
-     "d": "2026-08-19",
-     "c": 1402,
-     "v": 10751008
-    },
     {
      "d": "2026-08-20",
      "c": 1411.9,
@@ -1270,6 +1265,11 @@
      "d": "2026-12-17",
      "c": 1659.5,
      "v": 14724262
+    },
+    {
+     "d": "2026-12-18",
+     "c": 1636.3,
+     "v": 10206233
     }
    ]
   },
@@ -1280,11 +1280,6 @@
    "cap": "Large",
    "screenerId": "467",
    "prices": [
-    {
-     "d": "2026-08-19",
-     "c": 1922,
-     "v": 6615204
-    },
     {
      "d": "2026-08-20",
      "c": 1941.7,
@@ -1694,6 +1689,11 @@
      "d": "2026-12-17",
      "c": 2038,
      "v": 3843394
+    },
+    {
+     "d": "2026-12-18",
+     "c": 2002.4,
+     "v": 16276745
     }
    ]
   },
@@ -1704,11 +1704,6 @@
    "cap": "Large",
    "screenerId": "1489",
    "prices": [
-    {
-     "d": "2026-08-19",
-     "c": 1119.8,
-     "v": 8818200
-    },
     {
      "d": "2026-08-20",
      "c": 1130,
@@ -2118,6 +2113,11 @@
      "d": "2026-12-17",
      "c": 1095.2,
      "v": 10475481
+    },
+    {
+     "d": "2026-12-18",
+     "c": 1098.9,
+     "v": 10683404
     }
    ]
   },
@@ -2128,11 +2128,6 @@
    "cap": "Large",
    "screenerId": "1870",
    "prices": [
-    {
-     "d": "2026-08-19",
-     "c": 4041.3,
-     "v": 1250680
-    },
     {
      "d": "2026-08-20",
      "c": 4081,
@@ -2542,6 +2537,11 @@
      "d": "2026-12-17",
      "c": 4290,
      "v": 1542602
+    },
+    {
+     "d": "2026-12-18",
+     "c": 4324.8,
+     "v": 2058087
     }
    ]
   },
@@ -2552,11 +2552,6 @@
    "cap": "Large",
    "screenerId": "1552",
    "prices": [
-    {
-     "d": "2026-08-19",
-     "c": 267.05,
-     "v": 14990323
-    },
     {
      "d": "2026-08-20",
      "c": 271.65,
@@ -2966,6 +2961,11 @@
      "d": "2026-12-17",
      "c": 304.4,
      "v": 24240216
+    },
+    {
+     "d": "2026-12-18",
+     "c": 305,
+     "v": 23766095
     }
    ]
   },
@@ -2976,11 +2976,6 @@
    "cap": "Large",
    "screenerId": "3245",
    "prices": [
-    {
-     "d": "2026-08-19",
-     "c": 1900,
-     "v": 1836672
-    },
     {
      "d": "2026-08-20",
      "c": 1904,
@@ -3390,6 +3385,11 @@
      "d": "2026-12-17",
      "c": 2075,
      "v": 3297740
+    },
+    {
+     "d": "2026-12-18",
+     "c": 2170.8,
+     "v": 9062128
     }
    ]
   },
@@ -3400,11 +3400,6 @@
    "cap": "Large",
    "screenerId": "295",
    "prices": [
-    {
-     "d": "2026-08-19",
-     "c": 2630.8,
-     "v": 765395
-    },
     {
      "d": "2026-08-20",
      "c": 2625.2,
@@ -3814,6 +3809,11 @@
      "d": "2026-12-17",
      "c": 2559.4,
      "v": 442861
+    },
+    {
+     "d": "2026-12-18",
+     "c": 2536.7,
+     "v": 930597
     }
    ]
   },
@@ -3824,11 +3824,6 @@
    "cap": "Large",
    "screenerId": "3373",
    "prices": [
-    {
-     "d": "2026-08-19",
-     "c": 184,
-     "v": 16558150
-    },
     {
      "d": "2026-08-20",
      "c": 183.5,
@@ -4238,6 +4233,11 @@
      "d": "2026-12-17",
      "c": 162.11,
      "v": 15680695
+    },
+    {
+     "d": "2026-12-18",
+     "c": 163.04,
+     "v": 28661229
     }
    ]
   },
@@ -4248,11 +4248,6 @@
    "cap": "Large",
    "screenerId": "56",
    "prices": [
-    {
-     "d": "2026-08-19",
-     "c": 2990.3,
-     "v": 986916
-    },
     {
      "d": "2026-08-20",
      "c": 2994.9,
@@ -4662,6 +4657,11 @@
      "d": "2026-12-17",
      "c": 2401.7,
      "v": 1363479
+    },
+    {
+     "d": "2026-12-18",
+     "c": 2385.8,
+     "v": 1934426
     }
    ]
   },
@@ -4672,11 +4672,6 @@
    "cap": "Large",
    "screenerId": "3467",
    "prices": [
-    {
-     "d": "2026-08-19",
-     "c": 2953,
-     "v": 520286
-    },
     {
      "d": "2026-08-20",
      "c": 2970,
@@ -5086,6 +5081,11 @@
      "d": "2026-12-17",
      "c": 3221,
      "v": 1120172
+    },
+    {
+     "d": "2026-12-18",
+     "c": 3195.9,
+     "v": 11566239
     }
    ]
   },
@@ -5096,11 +5096,6 @@
    "cap": "Large",
    "screenerId": "2478",
    "prices": [
-    {
-     "d": "2026-08-19",
-     "c": 1650,
-     "v": 1132300
-    },
     {
      "d": "2026-08-20",
      "c": 1660,
@@ -5510,6 +5505,11 @@
      "d": "2026-12-17",
      "c": 1600.7,
      "v": 607513
+    },
+    {
+     "d": "2026-12-18",
+     "c": 1602.3,
+     "v": 726026
     }
    ]
   },
@@ -5520,11 +5520,6 @@
    "cap": "Mid",
    "screenerId": "567",
    "prices": [
-    {
-     "d": "2026-08-19",
-     "c": 1104.5,
-     "v": 1324277
-    },
     {
      "d": "2026-08-20",
      "c": 1107.7,
@@ -5934,6 +5929,11 @@
      "d": "2026-12-17",
      "c": 1333.5,
      "v": 5987618
+    },
+    {
+     "d": "2026-12-18",
+     "c": 1339.3,
+     "v": 1557443
     }
    ]
   },
@@ -5944,11 +5944,6 @@
    "cap": "Mid",
    "screenerId": "1274653",
    "prices": [
-    {
-     "d": "2026-08-19",
-     "c": 9140,
-     "v": 347766
-    },
     {
      "d": "2026-08-20",
      "c": 9125,
@@ -6358,6 +6353,11 @@
      "d": "2026-12-17",
      "c": 7431.5,
      "v": 232616
+    },
+    {
+     "d": "2026-12-18",
+     "c": 7337,
+     "v": 272587
     }
    ]
   },
@@ -6368,11 +6368,6 @@
    "cap": "Mid",
    "screenerId": "1274137",
    "prices": [
-    {
-     "d": "2026-08-19",
-     "c": 14462,
-     "v": 498562
-    },
     {
      "d": "2026-08-20",
      "c": 14850,
@@ -6782,6 +6777,11 @@
      "d": "2026-12-17",
      "c": 12680,
      "v": 257564
+    },
+    {
+     "d": "2026-12-18",
+     "c": 12942,
+     "v": 365363
     }
    ]
   },
@@ -6792,11 +6792,6 @@
    "cap": "Mid",
    "screenerId": "3305",
    "prices": [
-    {
-     "d": "2026-08-19",
-     "c": 46.77,
-     "v": 51640311
-    },
     {
      "d": "2026-08-20",
      "c": 47,
@@ -7206,6 +7201,11 @@
      "d": "2026-12-17",
      "c": 33.92,
      "v": 36149110
+    },
+    {
+     "d": "2026-12-18",
+     "c": 33.46,
+     "v": 59217178
     }
    ]
   },
@@ -7216,11 +7216,6 @@
    "cap": "Small",
    "screenerId": "1275358",
    "prices": [
-    {
-     "d": "2026-08-19",
-     "c": 3823.3,
-     "v": 2075093
-    },
     {
      "d": "2026-08-20",
      "c": 3815,
@@ -7630,19 +7625,52 @@
      "d": "2026-12-17",
      "c": 2595.9,
      "v": 671630
+    },
+    {
+     "d": "2026-12-18",
+     "c": 2624.9,
+     "v": 848415
     }
    ]
   }
  ],
  "announcements": [
   {
-   "id": "8ddf91a9ec25",
+   "id": "f1695913bd65",
+   "symbol": "SUNPHARMA",
+   "company": "Sun Pharma",
+   "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
+   "summary": "Moody's assigns Baa2 stable issuer rating to Organon after Sun Pharma acquisition, withdraws prior ratings.",
+   "date": "2026-12-18T19:51:51+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3e33e115-20f6-48db-a6fb-495f71f1bd77.pdf",
+   "category": "credit_rating",
+   "score": 35,
+   "tier": "notable",
+   "reason": "Credit rating action",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "fd58fc6b99f2",
+   "symbol": "TATASTEEL",
+   "company": "Tata Steel",
+   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
+   "summary": "Newspaper Advertisement - Disclosure under Regulation 30 of SEBI (LODR) Regulations, 2015",
+   "date": "2026-12-18T17:47:31+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=4a76709f-5766-46d8-887d-a65c821306fd.pdf",
+   "category": "unclassified",
+   "score": 5,
+   "tier": "routine",
+   "reason": "Routine compliance paperwork",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "4df4bce08e76",
    "symbol": "ICICIBANK",
    "company": "ICICI Bank",
-   "title": "Disclosure Under Regulation 30 Of The SEBI (LODR) Regulations, 2015",
-   "summary": "ICICI Bank IFSC unit completes USD 60 million senior unsecured floating rate notes issuance under USD 7.5 billion GMTN programme.",
-   "date": "2026-12-17T22:30:19+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c38177f0-c55f-452f-a5cc-b56502a001cf.pdf",
+   "title": "Filing Of Semi-Annual Report With Director Of Kanto Regional Finance Bureau",
+   "summary": "ICICI Bank files semi-annual report with Japan’s Kanto Regional Finance Bureau for April-September 2026.",
+   "date": "2026-12-18T17:43:19+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=0b07a4ba-827d-4711-b425-588b437fd2fa.pdf",
    "category": "press_release",
    "score": 30,
    "tier": "routine",
@@ -7650,10 +7678,56 @@
    "reason": "Rules unsure; model offline — unranked",
    "related": [
     {
+     "title": "Disclosure Under Regulation 30 Of The SEBI (LODR) Regulations, 2015",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c38177f0-c55f-452f-a5cc-b56502a001cf.pdf"
+    },
+    {
      "title": "Disclosure Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 (SEBI Listing Regulations)",
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=d0fa24be-248f-4fad-ac9f-3ee484ed2f48.pdf"
     }
    ]
+  },
+  {
+   "id": "d08ba07b3d30",
+   "symbol": "BHARTIARTL",
+   "company": "Bharti Airtel",
+   "title": "Disclosure Under Regulation 30 Of SEBI (LODR), Regulations, 2015",
+   "summary": "Bharti Airtel to pay ₹2,18,000 DoT penalty for alleged subscriber verification norms violation after Oct 2026 CAF audit.",
+   "date": "2026-12-18T12:03:17+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=dc501056-f3e2-4b92-88f8-dbe2e068dce9.pdf",
+   "category": "litigation",
+   "score": 25,
+   "tier": "routine",
+   "reason": "Legal / regulatory action · immaterial: ₹2.2 lakh vs ₹12,49,859 Cr market cap",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "04292c93ba3f",
+   "symbol": "ADANIENT",
+   "company": "Adani Enterprises",
+   "title": "Clarification sought from Adani Enterprises Ltd",
+   "summary": "Exchange has sought clarification from Adani Enterprises Ltd on December 18, 2026, with reference to news appeared in https://economictimes.indiatimes.com/ dated December 17, 2026 quoting ....",
+   "date": "2026-12-18T11:10:13+05:30",
+   "url": "/company/id/56/",
+   "category": "press_release",
+   "score": 30,
+   "tier": "routine",
+   "classifiedBy": "llm",
+   "reason": "Rules unsure; model offline — unranked"
+  },
+  {
+   "id": "e1b776f6ecd0",
+   "symbol": "ICICIBANK",
+   "company": "ICICI Bank",
+   "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
+   "summary": "ICICI Bank allots 37,510 equity shares of face value ₹2 each under Employees Stock Unit Scheme-2022.",
+   "date": "2026-12-18T10:54:06+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=dabbb60e-b6af-457d-aa1d-a5715f710f63.pdf",
+   "category": "unclassified",
+   "score": 8,
+   "tier": "routine",
+   "reason": "ESOP allotment — routine dilution, tiny",
+   "classifiedBy": "rules"
   },
   {
    "id": "d5050d0794b8",
@@ -7917,13 +7991,7 @@
    "score": 35,
    "tier": "notable",
    "reason": "Credit rating action",
-   "classifiedBy": "rules",
-   "related": [
-    {
-     "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=34686a4a-1450-44bb-981e-9b326c5ec7eb.pdf"
-    }
-   ]
+   "classifiedBy": "rules"
   },
   {
    "id": "353bb5db2225",
@@ -9658,62 +9726,6 @@
    "tier": "routine",
    "reason": "Credit rating action · just reaffirmed",
    "classifiedBy": "rules"
-  },
-  {
-   "id": "3bf67bb07371",
-   "symbol": "INFY",
-   "company": "Infosys",
-   "title": "Change In Corporate Office Address Of The Company'S Registrar And Share Transfer Agent",
-   "summary": "Infosys reports KFin Technologies’ corporate office address change effective December 1, 2026.",
-   "date": "2026-11-18T22:11:58+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c3935047-69f0-40a6-9b78-b17afcc7b1a3.pdf",
-   "category": "press_release",
-   "score": 30,
-   "tier": "routine",
-   "classifiedBy": "llm",
-   "reason": "Rules unsure; model offline — unranked"
-  },
-  {
-   "id": "8fc8b695b13d",
-   "symbol": "INFY",
-   "company": "Infosys",
-   "title": "Disclosure Under Regulation 30 Of SEBI LODR Regulations",
-   "summary": "Infosys Singapore to invest JPY 1.59bn for 10.1% stake in NTT Docomo Playspace JV.",
-   "date": "2026-11-18T22:08:01+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8629dba6-9d8f-487c-8f05-cc95e1588d94.pdf",
-   "category": "mna",
-   "score": 75,
-   "tier": "critical",
-   "reason": "M&A / corporate restructuring",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "9831cbf51d5b",
-   "symbol": "BHARTIARTL",
-   "company": "Bharti Airtel",
-   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-   "summary": "Newspaper advertisement in respect of the Second Reminder Notice for payment of First and Final Call on partly paid-up equity shares of Bharti Airtel Limited.",
-   "date": "2026-11-18T15:36:57+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a670cf06-dc92-4bbc-a388-9ec495c70181.pdf",
-   "category": "unclassified",
-   "score": 5,
-   "tier": "routine",
-   "reason": "Routine compliance paperwork",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "02f3f3eb0010",
-   "symbol": "ICICIBANK",
-   "company": "ICICI Bank",
-   "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
-   "summary": "Allotment of 461,865 equity shares at FV Rs. 2 each under ICICI Bank Employees Stock Option Scheme 2000.",
-   "date": "2026-11-18T10:09:24+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=351c34b7-08d4-4c74-8644-152b2054f464.pdf",
-   "category": "unclassified",
-   "score": 8,
-   "tier": "routine",
-   "reason": "ESOP allotment — routine dilution, tiny",
-   "classifiedBy": "rules"
   }
  ],
  "cost": [
@@ -9813,8 +9825,8 @@
   }
  ],
  "stats": {
-  "total": 27,
-  "byRules": 18,
-  "byLlm": 9
+  "total": 25,
+  "byRules": 17,
+  "byLlm": 8
  }
 }
