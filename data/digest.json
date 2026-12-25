@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T19:30:48.115Z",
+ "generatedAt": "2026-12-25T19:18:35.313Z",
  "holdings": [
   {
    "symbol": "RELIANCE",
@@ -8,11 +8,6 @@
    "cap": "Large",
    "screenerId": "2726",
    "prices": [
-    {
-     "d": "2026-08-27",
-     "c": 1282.2,
-     "v": 12324610
-    },
     {
      "d": "2026-08-28",
      "c": 1287,
@@ -428,11 +423,6 @@
    "screenerId": "1298",
    "prices": [
     {
-     "d": "2026-08-27",
-     "c": 711,
-     "v": 49417410
-    },
-    {
      "d": "2026-08-28",
      "c": 720.3,
      "v": 17623689
@@ -846,11 +836,6 @@
    "cap": "Large",
    "screenerId": "1384",
    "prices": [
-    {
-     "d": "2026-08-27",
-     "c": 1443,
-     "v": 12526579
-    },
     {
      "d": "2026-08-28",
      "c": 1422.8,
@@ -1266,11 +1251,6 @@
    "screenerId": "467",
    "prices": [
     {
-     "d": "2026-08-27",
-     "c": 1878.3,
-     "v": 9378893
-    },
-    {
      "d": "2026-08-28",
      "c": 1882.4,
      "v": 6324547
@@ -1684,11 +1664,6 @@
    "cap": "Large",
    "screenerId": "1489",
    "prices": [
-    {
-     "d": "2026-08-27",
-     "c": 1110.8,
-     "v": 7517978
-    },
     {
      "d": "2026-08-28",
      "c": 1144,
@@ -2104,11 +2079,6 @@
    "screenerId": "1870",
    "prices": [
     {
-     "d": "2026-08-27",
-     "c": 4027,
-     "v": 1318012
-    },
-    {
      "d": "2026-08-28",
      "c": 4045.8,
      "v": 931426
@@ -2522,11 +2492,6 @@
    "cap": "Large",
    "screenerId": "1552",
    "prices": [
-    {
-     "d": "2026-08-27",
-     "c": 269,
-     "v": 9951600
-    },
     {
      "d": "2026-08-28",
      "c": 266,
@@ -2942,11 +2907,6 @@
    "screenerId": "3245",
    "prices": [
     {
-     "d": "2026-08-27",
-     "c": 1913.3,
-     "v": 1214635
-    },
-    {
      "d": "2026-08-28",
      "c": 1920,
      "v": 1335397
@@ -3360,11 +3320,6 @@
    "cap": "Large",
    "screenerId": "295",
    "prices": [
-    {
-     "d": "2026-08-27",
-     "c": 2631,
-     "v": 586295
-    },
     {
      "d": "2026-08-28",
      "c": 2608.7,
@@ -3780,11 +3735,6 @@
    "screenerId": "3373",
    "prices": [
     {
-     "d": "2026-08-27",
-     "c": 186.8,
-     "v": 43271917
-    },
-    {
      "d": "2026-08-28",
      "c": 186.5,
      "v": 42186655
@@ -4198,11 +4148,6 @@
    "cap": "Large",
    "screenerId": "56",
    "prices": [
-    {
-     "d": "2026-08-27",
-     "c": 3169,
-     "v": 1875018
-    },
     {
      "d": "2026-08-28",
      "c": 3168.5,
@@ -4618,11 +4563,6 @@
    "screenerId": "3467",
    "prices": [
     {
-     "d": "2026-08-27",
-     "c": 2878.5,
-     "v": 783451
-    },
-    {
      "d": "2026-08-28",
      "c": 2898,
      "v": 503403
@@ -5036,11 +4976,6 @@
    "cap": "Large",
    "screenerId": "2478",
    "prices": [
-    {
-     "d": "2026-08-27",
-     "c": 1656,
-     "v": 905836
-    },
     {
      "d": "2026-08-28",
      "c": 1629.5,
@@ -5456,11 +5391,6 @@
    "screenerId": "567",
    "prices": [
     {
-     "d": "2026-08-27",
-     "c": 1189.2,
-     "v": 3480113
-    },
-    {
      "d": "2026-08-28",
      "c": 1191,
      "v": 1325560
@@ -5874,11 +5804,6 @@
    "cap": "Mid",
    "screenerId": "1274653",
    "prices": [
-    {
-     "d": "2026-08-27",
-     "c": 9079,
-     "v": 497704
-    },
     {
      "d": "2026-08-28",
      "c": 9088,
@@ -6294,11 +6219,6 @@
    "screenerId": "1274137",
    "prices": [
     {
-     "d": "2026-08-27",
-     "c": 14711,
-     "v": 294112
-    },
-    {
      "d": "2026-08-28",
      "c": 14650,
      "v": 242236
@@ -6712,11 +6632,6 @@
    "cap": "Mid",
    "screenerId": "3305",
    "prices": [
-    {
-     "d": "2026-08-27",
-     "c": 46.81,
-     "v": 26632720
-    },
     {
      "d": "2026-08-28",
      "c": 46.79,
@@ -7132,11 +7047,6 @@
    "screenerId": "1275358",
    "prices": [
     {
-     "d": "2026-08-27",
-     "c": 4018.8,
-     "v": 1007678
-    },
-    {
      "d": "2026-08-28",
      "c": 3943.1,
      "v": 710922
@@ -7545,6 +7455,20 @@
   }
  ],
  "announcements": [
+  {
+   "id": "3ff2e0f34abc",
+   "symbol": "ASIANPAINT",
+   "company": "Asian Paints",
+   "title": "Intimation Under Regulation 30 Of SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015 ('Listing Regulation') - Imposition Of Fines & Penalty",
+   "summary": "Dec 24 GST order demands ₹4.79 cr tax and ₹47.92 lakh penalty for FY23; Asian Paints to appeal.",
+   "date": "2026-12-25T15:29:34+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=96301986-76ee-422f-97d2-3967094a5508.pdf",
+   "category": "litigation",
+   "score": 25,
+   "tier": "routine",
+   "reason": "Legal / regulatory action · immaterial: ₹5 Cr vs ₹2,36,922 Cr market cap",
+   "classifiedBy": "rules"
+  },
   {
    "id": "1a6e915e3201",
    "symbol": "INFY",
@@ -9258,6 +9182,20 @@
    "classifiedBy": "rules"
   },
   {
+   "id": "ce804b1eb849",
+   "symbol": "KAYNES",
+   "company": "Kaynes Technology",
+   "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
+   "summary": "CARE reaffirmed and withdrew Kaynes' CARE A-; Stable/CARE A2+ bank facility ratings at company's request.",
+   "date": "2026-11-27T16:40:43+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5afa178b-d44b-404e-97e6-027ffa80df3d.pdf",
+   "category": "credit_rating",
+   "score": 20,
+   "tier": "routine",
+   "reason": "Credit rating action · just reaffirmed",
+   "classifiedBy": "rules"
+  },
+  {
    "id": "6ef990f2a231",
    "symbol": "BHARTIARTL",
    "company": "Bharti Airtel",
@@ -9382,96 +9320,6 @@
    "tier": "routine",
    "reason": "Investor meeting / deck · only a notice of a future event",
    "classifiedBy": "rules"
-  },
-  {
-   "id": "41ef419a7a43",
-   "symbol": "HDFCBANK",
-   "company": "HDFC Bank",
-   "title": "Announcement under Regulation 30 (LODR)-Change in Directorate",
-   "summary": "HDFC Bank reappoints Harsh Kumar Bhanwala as Independent Director for 5 years from Jan 25, 2027.",
-   "date": "2026-11-25T18:00:23+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=74191bfa-12e0-4cc3-9e25-56875f02c1a5.pdf",
-   "category": "management_change",
-   "score": 45,
-   "tier": "notable",
-   "reason": "Change at the top · board seat, non-executive",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "7721665f84d8",
-   "symbol": "KAYNES",
-   "company": "Kaynes Technology",
-   "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
-   "summary": "CARE Ratings withdrew Kaynes Technology's credit rating at company request, effective Nov 24, 2026.",
-   "date": "2026-11-25T17:53:50+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=3226cf9e-30a1-40bd-a036-d62c9d23d31c.pdf",
-   "category": "credit_rating",
-   "score": 35,
-   "tier": "notable",
-   "reason": "Credit rating action",
-   "classifiedBy": "rules",
-   "related": [
-    {
-     "title": "Announcement under Regulation 30 (LODR)-Credit Rating",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5afa178b-d44b-404e-97e6-027ffa80df3d.pdf"
-    }
-   ]
-  },
-  {
-   "id": "b647591b4ce2",
-   "symbol": "INFY",
-   "company": "Infosys",
-   "title": "Infosys Becomes The World'S First Organization To Achieve CMMI AI Maturity (AIM) Level 5",
-   "summary": "Infosys becomes world’s first organization assessed at CMMI AI Maturity Level 5.",
-   "date": "2026-11-25T15:00:38+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f86ff4b5-e639-40f4-86ce-a1aa56b9576c.pdf",
-   "category": "press_release",
-   "score": 30,
-   "tier": "routine",
-   "classifiedBy": "llm",
-   "reason": "Rules unsure; model offline — unranked"
-  },
-  {
-   "id": "87e21b4c8edf",
-   "symbol": "SUZLON",
-   "company": "Suzlon Energy",
-   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
-   "summary": "Suzlon lays foundation for 1 GW Thoothukudi blade plant; ₹200 Cr investment, operational in ~12 months.",
-   "date": "2026-11-25T13:54:35+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=01aa4806-151c-45a1-84f1-aea2de792736.pdf",
-   "category": "press_release",
-   "score": 30,
-   "tier": "routine",
-   "classifiedBy": "llm",
-   "reason": "Rules unsure; model offline — unranked"
-  },
-  {
-   "id": "08f9170e4f54",
-   "symbol": "ICICIBANK",
-   "company": "ICICI Bank",
-   "title": "Disclosure Under Regulation 30 Read With Para A Of Schedule III And Regulation 46(2) Of The SEBI (Listing Obligatons And Disclosure Requirements) Regulations, 2015",
-   "summary": "ICICI Bank to attend Macquarie Annual India Tour investor meet on Dec 1, 2026.",
-   "date": "2026-11-25T13:44:25+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=cc0b3249-6498-4acb-aa0b-a7571731c11d.pdf",
-   "category": "investor_meetings",
-   "score": 15,
-   "tier": "routine",
-   "reason": "Investor meeting / deck",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "6aba338b95a4",
-   "symbol": "LT",
-   "company": "Larsen & Toubro",
-   "title": "Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order",
-   "summary": "L&T wins significant order for 300 MW/900 MWh BESS at Khavda, Gujarat.",
-   "date": "2026-11-25T11:20:36+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=a0055d51-931d-4156-bcda-4e278bc60805.pdf",
-   "category": "press_release",
-   "score": 30,
-   "tier": "routine",
-   "classifiedBy": "llm",
-   "reason": "Rules unsure; model offline — unranked"
   }
  ],
  "cost": [
@@ -9571,8 +9419,8 @@
   }
  ],
  "stats": {
-  "total": 18,
-  "byRules": 16,
-  "byLlm": 2
+  "total": 12,
+  "byRules": 11,
+  "byLlm": 1
  }
 }
