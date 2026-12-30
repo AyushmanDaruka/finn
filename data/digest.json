@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T20:46:30.418Z",
+ "generatedAt": "2026-12-30T23:37:33.058Z",
  "holdings": [
   {
    "symbol": "RELIANCE",
@@ -423,11 +423,6 @@
    "screenerId": "1298",
    "prices": [
     {
-     "d": "2026-09-01",
-     "c": 711.9,
-     "v": 47235118
-    },
-    {
      "d": "2026-09-02",
      "c": 700.8,
      "v": 38972329
@@ -826,6 +821,11 @@
      "d": "2026-12-29",
      "c": 850.75,
      "v": 24210201
+    },
+    {
+     "d": "2026-12-30",
+     "c": 831.8,
+     "v": 24627315
     }
    ]
   },
@@ -836,11 +836,6 @@
    "cap": "Large",
    "screenerId": "1384",
    "prices": [
-    {
-     "d": "2026-09-01",
-     "c": 1438,
-     "v": 10723219
-    },
     {
      "d": "2026-09-02",
      "c": 1426.5,
@@ -1240,6 +1235,11 @@
      "d": "2026-12-29",
      "c": 1642.1,
      "v": 9892712
+    },
+    {
+     "d": "2026-12-30",
+     "c": 1612,
+     "v": 9272085
     }
    ]
   },
@@ -1250,11 +1250,6 @@
    "cap": "Large",
    "screenerId": "467",
    "prices": [
-    {
-     "d": "2026-09-01",
-     "c": 1877.2,
-     "v": 10568198
-    },
     {
      "d": "2026-09-02",
      "c": 1862.8,
@@ -1654,6 +1649,11 @@
      "d": "2026-12-29",
      "c": 1954,
      "v": 3933155
+    },
+    {
+     "d": "2026-12-30",
+     "c": 1957,
+     "v": 4474778
     }
    ]
   },
@@ -1664,11 +1664,6 @@
    "cap": "Large",
    "screenerId": "1489",
    "prices": [
-    {
-     "d": "2026-09-01",
-     "c": 1156,
-     "v": 13744197
-    },
     {
      "d": "2026-09-02",
      "c": 1140,
@@ -2068,6 +2063,11 @@
      "d": "2026-12-29",
      "c": 1088.5,
      "v": 4219268
+    },
+    {
+     "d": "2026-12-30",
+     "c": 1088,
+     "v": 4812363
     }
    ]
   },
@@ -2078,11 +2078,6 @@
    "cap": "Large",
    "screenerId": "1870",
    "prices": [
-    {
-     "d": "2026-09-01",
-     "c": 3980.1,
-     "v": 968219
-    },
     {
      "d": "2026-09-02",
      "c": 3981,
@@ -2482,6 +2477,11 @@
      "d": "2026-12-29",
      "c": 4187,
      "v": 1280991
+    },
+    {
+     "d": "2026-12-30",
+     "c": 4187.5,
+     "v": 1497779
     }
    ]
   },
@@ -2492,11 +2492,6 @@
    "cap": "Large",
    "screenerId": "1552",
    "prices": [
-    {
-     "d": "2026-09-01",
-     "c": 266.6,
-     "v": 33051725
-    },
     {
      "d": "2026-09-02",
      "c": 266.3,
@@ -2896,6 +2891,11 @@
      "d": "2026-12-29",
      "c": 298.05,
      "v": 13719240
+    },
+    {
+     "d": "2026-12-30",
+     "c": 293.1,
+     "v": 11020050
     }
    ]
   },
@@ -2906,11 +2906,6 @@
    "cap": "Large",
    "screenerId": "3245",
    "prices": [
-    {
-     "d": "2026-09-01",
-     "c": 1929,
-     "v": 3809305
-    },
     {
      "d": "2026-09-02",
      "c": 1931.7,
@@ -3310,6 +3305,11 @@
      "d": "2026-12-29",
      "c": 2167.5,
      "v": 2952257
+    },
+    {
+     "d": "2026-12-30",
+     "c": 2206.2,
+     "v": 4347528
     }
    ]
   },
@@ -3320,11 +3320,6 @@
    "cap": "Large",
    "screenerId": "295",
    "prices": [
-    {
-     "d": "2026-09-01",
-     "c": 2575.5,
-     "v": 1065733
-    },
     {
      "d": "2026-09-02",
      "c": 2527.5,
@@ -3724,6 +3719,11 @@
      "d": "2026-12-29",
      "c": 2450,
      "v": 706212
+    },
+    {
+     "d": "2026-12-30",
+     "c": 2419.9,
+     "v": 1633576
     }
    ]
   },
@@ -3734,11 +3734,6 @@
    "cap": "Large",
    "screenerId": "3373",
    "prices": [
-    {
-     "d": "2026-09-01",
-     "c": 184.07,
-     "v": 48613010
-    },
     {
      "d": "2026-09-02",
      "c": 183.85,
@@ -4138,6 +4133,11 @@
      "d": "2026-12-29",
      "c": 157.95,
      "v": 17382261
+    },
+    {
+     "d": "2026-12-30",
+     "c": 155.07,
+     "v": 38692133
     }
    ]
   },
@@ -4148,11 +4148,6 @@
    "cap": "Large",
    "screenerId": "56",
    "prices": [
-    {
-     "d": "2026-09-01",
-     "c": 2863.9,
-     "v": 4096532
-    },
     {
      "d": "2026-09-02",
      "c": 2891.8,
@@ -4552,6 +4547,11 @@
      "d": "2026-12-29",
      "c": 2256,
      "v": 1086512
+    },
+    {
+     "d": "2026-12-30",
+     "c": 2256.5,
+     "v": 1426206
     }
    ]
   },
@@ -4562,11 +4562,6 @@
    "cap": "Large",
    "screenerId": "3467",
    "prices": [
-    {
-     "d": "2026-09-01",
-     "c": 2855,
-     "v": 677021
-    },
     {
      "d": "2026-09-02",
      "c": 2852.3,
@@ -4966,6 +4961,11 @@
      "d": "2026-12-29",
      "c": 3264,
      "v": 868981
+    },
+    {
+     "d": "2026-12-30",
+     "c": 3309.5,
+     "v": 1896309
     }
    ]
   },
@@ -4976,11 +4976,6 @@
    "cap": "Large",
    "screenerId": "2478",
    "prices": [
-    {
-     "d": "2026-09-01",
-     "c": 1643.5,
-     "v": 1002905
-    },
     {
      "d": "2026-09-02",
      "c": 1637,
@@ -5380,6 +5375,11 @@
      "d": "2026-12-29",
      "c": 1595.7,
      "v": 721456
+    },
+    {
+     "d": "2026-12-30",
+     "c": 1577,
+     "v": 351708
     }
    ]
   },
@@ -5390,11 +5390,6 @@
    "cap": "Mid",
    "screenerId": "567",
    "prices": [
-    {
-     "d": "2026-09-01",
-     "c": 1167.8,
-     "v": 1184212
-    },
     {
      "d": "2026-09-02",
      "c": 1154.2,
@@ -5794,6 +5789,11 @@
      "d": "2026-12-29",
      "c": 1307.9,
      "v": 1135632
+    },
+    {
+     "d": "2026-12-30",
+     "c": 1306.5,
+     "v": 1246143
     }
    ]
   },
@@ -5804,11 +5804,6 @@
    "cap": "Mid",
    "screenerId": "1274653",
    "prices": [
-    {
-     "d": "2026-09-01",
-     "c": 8895.5,
-     "v": 684621
-    },
     {
      "d": "2026-09-02",
      "c": 8804,
@@ -6208,6 +6203,11 @@
      "d": "2026-12-29",
      "c": 7112.5,
      "v": 480812
+    },
+    {
+     "d": "2026-12-30",
+     "c": 6749.5,
+     "v": 1201312
     }
    ]
   },
@@ -6218,11 +6218,6 @@
    "cap": "Mid",
    "screenerId": "1274137",
    "prices": [
-    {
-     "d": "2026-09-01",
-     "c": 14461,
-     "v": 241944
-    },
     {
      "d": "2026-09-02",
      "c": 14590,
@@ -6622,6 +6617,11 @@
      "d": "2026-12-29",
      "c": 12120,
      "v": 281428
+    },
+    {
+     "d": "2026-12-30",
+     "c": 11400,
+     "v": 4353546
     }
    ]
   },
@@ -6632,11 +6632,6 @@
    "cap": "Mid",
    "screenerId": "3305",
    "prices": [
-    {
-     "d": "2026-09-01",
-     "c": 46.5,
-     "v": 41999285
-    },
     {
      "d": "2026-09-02",
      "c": 45.46,
@@ -7036,6 +7031,11 @@
      "d": "2026-12-29",
      "c": 32,
      "v": 47138211
+    },
+    {
+     "d": "2026-12-30",
+     "c": 30.48,
+     "v": 63501304
     }
    ]
   },
@@ -7046,11 +7046,6 @@
    "cap": "Small",
    "screenerId": "1275358",
    "prices": [
-    {
-     "d": "2026-09-01",
-     "c": 3600.5,
-     "v": 1200480
-    },
     {
      "d": "2026-09-02",
      "c": 3583,
@@ -7450,11 +7445,116 @@
      "d": "2026-12-29",
      "c": 2584.9,
      "v": 1410863
+    },
+    {
+     "d": "2026-12-30",
+     "c": 2328,
+     "v": 5108489
     }
    ]
   }
  ],
  "announcements": [
+  {
+   "id": "bb08dd9f31fb",
+   "symbol": "ZYDUSLIFE",
+   "company": "Zydus Lifesciences",
+   "title": "Announcement under Regulation 30 (LODR)-Press Release / Media Release",
+   "summary": "Zydus, Formycon sign exclusive licensing pact for pembrolizumab biosimilar FYB206 across 21 European markets.",
+   "date": "2026-12-30T20:05:06+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=aebc1919-fc73-4230-89d3-f43ad8068a93.pdf",
+   "category": "press_release",
+   "score": 30,
+   "tier": "routine",
+   "classifiedBy": "llm",
+   "reason": "Rules unsure; model offline — unranked"
+  },
+  {
+   "id": "8d94bac00fd7",
+   "symbol": "ASIANPAINT",
+   "company": "Asian Paints",
+   "title": "Regulation 30 - Imposition Of Fines & Penalty",
+   "summary": "GST order demands ₹109.56 Cr tax plus ₹10.96 Cr penalty for FY23 excess ITC; company to appeal.",
+   "date": "2026-12-30T17:12:49+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=693460a1-6ed2-4eee-913f-4f8615867676.pdf",
+   "category": "litigation",
+   "score": 70,
+   "tier": "critical",
+   "reason": "Legal / regulatory action",
+   "classifiedBy": "rules",
+   "related": [
+    {
+     "title": "Imposition Of Fines And Penalty",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fd22de15-a3dd-47f7-b6da-fc4085090c7f.pdf"
+    },
+    {
+     "title": "Imposition Of Fines & Penalty",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2cb2cbe4-e814-428c-a846-161a88322ce6.pdf"
+    }
+   ]
+  },
+  {
+   "id": "664626e5cd5b",
+   "symbol": "ICICIBANK",
+   "company": "ICICI Bank",
+   "title": "Disclosure Under Regulation 30 Of The SEBI (Listing Obligations And Disclosure Requirements) Regulations, 2015",
+   "summary": "ICICI Bank GST demand of ₹229.14 crore upheld; ₹22.91 crore penalty imposed; bank to contest.",
+   "date": "2026-12-30T16:33:31+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7298e4d8-a978-4274-9027-a6194c35e5bd.pdf",
+   "category": "litigation",
+   "score": 70,
+   "tier": "critical",
+   "reason": "Legal / regulatory action",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "7e5d516c2405",
+   "symbol": "PIDILITIND",
+   "company": "Pidilite Industries",
+   "title": "Disclosure Under Regulation 30 Of SEBI (LODR) Regulations, 2015",
+   "summary": "Pidilite: ₹2.11 crore GST penalty for FY23; appealable, no material impact.",
+   "date": "2026-12-30T15:39:55+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8827eee3-981d-4a6e-90b9-fc87084bf883.pdf",
+   "category": "litigation",
+   "score": 25,
+   "tier": "routine",
+   "reason": "Legal / regulatory action · immaterial: ₹2 Cr vs ₹1,60,627 Cr market cap",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "995ce10f7a28",
+   "symbol": "ZYDUSLIFE",
+   "company": "Zydus Lifesciences",
+   "title": "Revision In ESG Rating",
+   "summary": "Zydus Lifesciences' SES ESG score revised from 69.8 to 70.2 for FY2025-26, categorized Medium Risk.",
+   "date": "2026-12-30T15:12:50+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=200abc95-a0a9-4972-9b15-c6edb57cc7a0.pdf",
+   "category": "unclassified",
+   "score": 5,
+   "tier": "routine",
+   "reason": "Routine compliance paperwork",
+   "classifiedBy": "rules"
+  },
+  {
+   "id": "c394e544f9e5",
+   "symbol": "DIXON",
+   "company": "Dixon Technologies",
+   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
+   "summary": "Dixon held one-on-one in-person meeting with DSP Mutual Fund on 29 Dec 2026; no UPSI shared.",
+   "date": "2026-12-30T09:56:39+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2f4c5e00-569b-4bd2-8796-7849f2bedee7.pdf",
+   "category": "investor_meetings",
+   "score": 15,
+   "tier": "routine",
+   "reason": "Investor meeting / deck",
+   "classifiedBy": "rules",
+   "related": [
+    {
+     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
+     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5741ff46-ec0d-44d2-99ba-4e3e5c1de8a5.pdf"
+    }
+   ]
+  },
   {
    "id": "355a9c4a5259",
    "symbol": "ADANIENT",
@@ -7502,20 +7602,6 @@
      "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=dc2c8b57-e61b-4c25-977c-d2f7af8238b2.pdf"
     }
    ]
-  },
-  {
-   "id": "6c0761747708",
-   "symbol": "ASIANPAINT",
-   "company": "Asian Paints",
-   "title": "Imposition Of Fines & Penalty",
-   "summary": "Asian Paints receives GST demand order: ₹1.01 Cr tax, ₹77.37 L interest, ₹10.06 L penalty; to appeal.",
-   "date": "2026-12-29T13:37:23+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=2cb2cbe4-e814-428c-a846-161a88322ce6.pdf",
-   "category": "litigation",
-   "score": 25,
-   "tier": "routine",
-   "reason": "Legal / regulatory action · immaterial: ₹1 Cr vs ₹2,35,003 Cr market cap",
-   "classifiedBy": "rules"
   },
   {
    "id": "93a79491b0ee",
@@ -8065,17 +8151,7 @@
    "score": 15,
    "tier": "routine",
    "reason": "Investor meeting / deck",
-   "classifiedBy": "rules",
-   "related": [
-    {
-     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=581fe59a-8b3c-4287-a084-e0130ecdbaf1.pdf"
-    },
-    {
-     "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Outcome",
-     "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=f19d15f3-fa93-4154-9a2a-695ad99ce91e.pdf"
-    }
-   ]
+   "classifiedBy": "rules"
   },
   {
    "id": "282c47670ed9",
@@ -9180,90 +9256,6 @@
    "tier": "routine",
    "reason": "ESOP allotment — routine dilution, tiny",
    "classifiedBy": "rules"
-  },
-  {
-   "id": "3defeae9265a",
-   "symbol": "HDFCBANK",
-   "company": "HDFC Bank",
-   "title": "Announcement under Regulation 30 (LODR)-Change in Management",
-   "summary": "CFO Srinivasan Vaidyanathan superannuated Nov 30, 2026; Puneet Sharma becomes HDFC Bank CFO from Dec 1.",
-   "date": "2026-11-30T20:31:49+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8e7b8326-b1a4-4195-bc42-788b891b4f00.pdf",
-   "category": "management_change",
-   "score": 60,
-   "tier": "notable",
-   "reason": "Change at the top · CXO-level · below CXO",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "27c72e06a39f",
-   "symbol": "TRENT",
-   "company": "Trent",
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "summary": "Trent to hold one-to-one analyst meeting with Phillip Capital on 4 December 2026.",
-   "date": "2026-11-30T17:36:42+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=bd9d674f-9ed9-4ae2-926b-2b1ea3f8d072.pdf",
-   "category": "investor_meetings",
-   "score": 0,
-   "tier": "routine",
-   "reason": "Investor meeting / deck · only a notice of a future event",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "3ed3c94edd97",
-   "symbol": "ZYDUSLIFE",
-   "company": "Zydus Lifesciences",
-   "title": "Board Meeting Outcome for Outcome Of Board Meeting Held On November 30, 2026",
-   "summary": "Zydus to acquire 100% of Sintetica for CHF 190 mn EV; close early 2027.",
-   "date": "2026-11-30T13:00:19+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=78de58fa-3493-47b4-8c20-667f91d9f886.pdf",
-   "category": "results",
-   "score": 85,
-   "tier": "critical",
-   "reason": "Results approved at board meeting",
-   "classifiedBy": "rules",
-   "enrichment": {
-    "kind": "results",
-    "quarter": "Sep 2026",
-    "basis": "consolidated",
-    "unit": "₹ Cr",
-    "revenue": {
-     "current": 7910,
-     "prevQ": 8017,
-     "yearAgoQ": 6123
-    },
-    "ebitda": {
-     "current": 1894,
-     "prevQ": 1929,
-     "yearAgoQ": 2016
-    },
-    "pbt": {
-     "current": 1262,
-     "prevQ": 1369,
-     "yearAgoQ": 1687
-    },
-    "pat": {
-     "current": 928,
-     "prevQ": 1011,
-     "yearAgoQ": 1239
-    },
-    "isBank": false,
-    "source": "screener"
-   }
-  },
-  {
-   "id": "1d6f739bbd93",
-   "symbol": "HDFCBANK",
-   "company": "HDFC Bank",
-   "title": "Announcement under Regulation 30 (LODR)-Allotment of ESOP / ESPS",
-   "summary": "HDFC Bank allots 11,94,520 equity shares under ESOP/RSU on Nov 30, 2026; paid-up capital rises to 15,43,50,18,266 shares.",
-   "date": "2026-11-30T12:29:35+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5dbcde80-76ca-425c-bb59-3ea8ce8fa629.pdf",
-   "category": "unclassified",
-   "score": 8,
-   "tier": "routine",
-   "reason": "ESOP allotment — routine dilution, tiny",
-   "classifiedBy": "rules"
   }
  ],
  "cost": [
@@ -9363,8 +9355,8 @@
   }
  ],
  "stats": {
-  "total": 14,
-  "byRules": 12,
+  "total": 16,
+  "byRules": 14,
   "byLlm": 2
  }
 }
