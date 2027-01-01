@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T20:31:43.190Z",
+ "generatedAt": "2027-01-01T20:51:27.159Z",
  "holdings": [
   {
    "symbol": "RELIANCE",
@@ -423,11 +423,6 @@
    "screenerId": "1298",
    "prices": [
     {
-     "d": "2026-09-03",
-     "c": 706.65,
-     "v": 29676772
-    },
-    {
      "d": "2026-09-04",
      "c": 712.1,
      "v": 15241967
@@ -826,6 +821,11 @@
      "d": "2026-12-31",
      "c": 847.9,
      "v": 18792013
+    },
+    {
+     "d": "2027-01-01",
+     "c": 842.5,
+     "v": 6736993
     }
    ]
   },
@@ -836,11 +836,6 @@
    "cap": "Large",
    "screenerId": "1384",
    "prices": [
-    {
-     "d": "2026-09-03",
-     "c": 1430,
-     "v": 11161329
-    },
     {
      "d": "2026-09-04",
      "c": 1423.2,
@@ -1240,6 +1235,11 @@
      "d": "2026-12-31",
      "c": 1623.8,
      "v": 11334774
+    },
+    {
+     "d": "2027-01-01",
+     "c": 1627.4,
+     "v": 5245061
     }
    ]
   },
@@ -1250,11 +1250,6 @@
    "cap": "Large",
    "screenerId": "467",
    "prices": [
-    {
-     "d": "2026-09-03",
-     "c": 1869,
-     "v": 3996264
-    },
     {
      "d": "2026-09-04",
      "c": 1840,
@@ -1654,6 +1649,11 @@
      "d": "2026-12-31",
      "c": 1962,
      "v": 3087441
+    },
+    {
+     "d": "2027-01-01",
+     "c": 1963.1,
+     "v": 1839058
     }
    ]
   },
@@ -1664,11 +1664,6 @@
    "cap": "Large",
    "screenerId": "1489",
    "prices": [
-    {
-     "d": "2026-09-03",
-     "c": 1130.3,
-     "v": 6281890
-    },
     {
      "d": "2026-09-04",
      "c": 1130,
@@ -2068,6 +2063,11 @@
      "d": "2026-12-31",
      "c": 1086.4,
      "v": 7008375
+    },
+    {
+     "d": "2027-01-01",
+     "c": 1074,
+     "v": 4173072
     }
    ]
   },
@@ -2078,11 +2078,6 @@
    "cap": "Large",
    "screenerId": "1870",
    "prices": [
-    {
-     "d": "2026-09-03",
-     "c": 3975,
-     "v": 1006675
-    },
     {
      "d": "2026-09-04",
      "c": 3964.1,
@@ -2482,6 +2477,11 @@
      "d": "2026-12-31",
      "c": 4200,
      "v": 831116
+    },
+    {
+     "d": "2027-01-01",
+     "c": 4193.5,
+     "v": 652678
     }
    ]
   },
@@ -2492,11 +2492,6 @@
    "cap": "Large",
    "screenerId": "1552",
    "prices": [
-    {
-     "d": "2026-09-03",
-     "c": 263,
-     "v": 18768607
-    },
     {
      "d": "2026-09-04",
      "c": 264.1,
@@ -2896,6 +2891,11 @@
      "d": "2026-12-31",
      "c": 296.3,
      "v": 6358865
+    },
+    {
+     "d": "2027-01-01",
+     "c": 297.25,
+     "v": 6816192
     }
    ]
   },
@@ -2906,11 +2906,6 @@
    "cap": "Large",
    "screenerId": "3245",
    "prices": [
-    {
-     "d": "2026-09-03",
-     "c": 1916,
-     "v": 1369715
-    },
     {
      "d": "2026-09-04",
      "c": 1899,
@@ -3310,6 +3305,11 @@
      "d": "2026-12-31",
      "c": 2136,
      "v": 2600095
+    },
+    {
+     "d": "2027-01-01",
+     "c": 2139,
+     "v": 1435372
     }
    ]
   },
@@ -3320,11 +3320,6 @@
    "cap": "Large",
    "screenerId": "295",
    "prices": [
-    {
-     "d": "2026-09-03",
-     "c": 2541.6,
-     "v": 612062
-    },
     {
      "d": "2026-09-04",
      "c": 2527.3,
@@ -3724,6 +3719,11 @@
      "d": "2026-12-31",
      "c": 2451.1,
      "v": 573044
+    },
+    {
+     "d": "2027-01-01",
+     "c": 2451,
+     "v": 216296
     }
    ]
   },
@@ -3734,11 +3734,6 @@
    "cap": "Large",
    "screenerId": "3373",
    "prices": [
-    {
-     "d": "2026-09-03",
-     "c": 184.2,
-     "v": 23209083
-    },
     {
      "d": "2026-09-04",
      "c": 188.79,
@@ -4138,6 +4133,11 @@
      "d": "2026-12-31",
      "c": 156.8,
      "v": 19408240
+    },
+    {
+     "d": "2027-01-01",
+     "c": 155.2,
+     "v": 8223018
     }
    ]
   },
@@ -4148,11 +4148,6 @@
    "cap": "Large",
    "screenerId": "56",
    "prices": [
-    {
-     "d": "2026-09-03",
-     "c": 2901,
-     "v": 875131
-    },
     {
      "d": "2026-09-04",
      "c": 2938,
@@ -4552,6 +4547,11 @@
      "d": "2026-12-31",
      "c": 2248.5,
      "v": 1184161
+    },
+    {
+     "d": "2027-01-01",
+     "c": 2237,
+     "v": 958200
     }
    ]
   },
@@ -4562,11 +4562,6 @@
    "cap": "Large",
    "screenerId": "3467",
    "prices": [
-    {
-     "d": "2026-09-03",
-     "c": 2815.6,
-     "v": 557555
-    },
     {
      "d": "2026-09-04",
      "c": 2853,
@@ -4966,6 +4961,11 @@
      "d": "2026-12-31",
      "c": 3378,
      "v": 1014241
+    },
+    {
+     "d": "2027-01-01",
+     "c": 3423,
+     "v": 1197620
     }
    ]
   },
@@ -4976,11 +4976,6 @@
    "cap": "Large",
    "screenerId": "2478",
    "prices": [
-    {
-     "d": "2026-09-03",
-     "c": 1638.3,
-     "v": 592159
-    },
     {
      "d": "2026-09-04",
      "c": 1629.5,
@@ -5380,6 +5375,11 @@
      "d": "2026-12-31",
      "c": 1589.1,
      "v": 195920
+    },
+    {
+     "d": "2027-01-01",
+     "c": 1585.6,
+     "v": 158099
     }
    ]
   },
@@ -5390,11 +5390,6 @@
    "cap": "Mid",
    "screenerId": "567",
    "prices": [
-    {
-     "d": "2026-09-03",
-     "c": 1143,
-     "v": 992526
-    },
     {
      "d": "2026-09-04",
      "c": 1120,
@@ -5794,6 +5789,11 @@
      "d": "2026-12-31",
      "c": 1296,
      "v": 1235986
+    },
+    {
+     "d": "2027-01-01",
+     "c": 1303,
+     "v": 819866
     }
    ]
   },
@@ -5804,11 +5804,6 @@
    "cap": "Mid",
    "screenerId": "1274653",
    "prices": [
-    {
-     "d": "2026-09-03",
-     "c": 8807.5,
-     "v": 220374
-    },
     {
      "d": "2026-09-04",
      "c": 8300,
@@ -6208,6 +6203,11 @@
      "d": "2026-12-31",
      "c": 7300,
      "v": 3310300
+    },
+    {
+     "d": "2027-01-01",
+     "c": 7195,
+     "v": 246302
     }
    ]
   },
@@ -6218,11 +6218,6 @@
    "cap": "Mid",
    "screenerId": "1274137",
    "prices": [
-    {
-     "d": "2026-09-03",
-     "c": 14445,
-     "v": 274638
-    },
     {
      "d": "2026-09-04",
      "c": 14240,
@@ -6622,6 +6617,11 @@
      "d": "2026-12-31",
      "c": 11699,
      "v": 625602
+    },
+    {
+     "d": "2027-01-01",
+     "c": 11670,
+     "v": 195632
     }
    ]
   },
@@ -6632,11 +6632,6 @@
    "cap": "Mid",
    "screenerId": "3305",
    "prices": [
-    {
-     "d": "2026-09-03",
-     "c": 46.03,
-     "v": 35219480
-    },
     {
      "d": "2026-09-04",
      "c": 45.35,
@@ -7036,6 +7031,11 @@
      "d": "2026-12-31",
      "c": 30.8,
      "v": 47852518
+    },
+    {
+     "d": "2027-01-01",
+     "c": 31.07,
+     "v": 32074729
     }
    ]
   },
@@ -7046,11 +7046,6 @@
    "cap": "Small",
    "screenerId": "1275358",
    "prices": [
-    {
-     "d": "2026-09-03",
-     "c": 3485,
-     "v": 1145971
-    },
     {
      "d": "2026-09-04",
      "c": 3598,
@@ -7450,11 +7445,30 @@
      "d": "2026-12-31",
      "c": 2311,
      "v": 1494522
+    },
+    {
+     "d": "2027-01-01",
+     "c": 2363,
+     "v": 986753
     }
    ]
   }
  ],
  "announcements": [
+  {
+   "id": "df0c6fbe9521",
+   "symbol": "ZYDUSLIFE",
+   "company": "Zydus Lifesciences",
+   "title": "Receipt Of Demand Order-In-Original By Zydus Healthcare Limited, A Wholly Owned Subsidiary Of The Company",
+   "summary": "Zydus Healthcare receives GST demand order of ₹6.7 crore for FY23; will file appeal.",
+   "date": "2027-01-01T13:01:15+05:30",
+   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=665ea6f8-ea40-4001-830e-bd03be79a4a7.pdf",
+   "category": "litigation",
+   "score": 25,
+   "tier": "routine",
+   "reason": "Legal / regulatory action · immaterial: ₹7 Cr vs ₹1,29,975 Cr market cap",
+   "classifiedBy": "rules"
+  },
   {
    "id": "9ad684275293",
    "symbol": "HDFCBANK",
@@ -9066,104 +9080,6 @@
    "tier": "routine",
    "reason": "Legal / regulatory action · immaterial: ₹1.0 lakh vs ₹12,81,996 Cr market cap",
    "classifiedBy": "rules"
-  },
-  {
-   "id": "79a13b641f36",
-   "symbol": "LT",
-   "company": "Larsen & Toubro",
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "summary": "L&T to host investor meet at Kattupalli shipyard and modular fabrication facility on Dec 7, 2026.",
-   "date": "2026-12-02T21:40:56+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7f56872d-0111-4e5a-9ded-fe5cd2b0c3e7.pdf",
-   "category": "investor_meetings",
-   "score": 0,
-   "tier": "routine",
-   "reason": "Investor meeting / deck · only a notice of a future event",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "0a5716cddc87",
-   "symbol": "TATASTEEL",
-   "company": "Tata Steel",
-   "title": "Announcement under Regulation 30 (LODR)-Change in Management",
-   "summary": "Sandeep Bhattacharya resigns as VP Financial Control & Business Analytics, Tata Steel, effective Dec 2, 2026, for personal reasons.",
-   "date": "2026-12-02T20:28:58+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7b3ac835-a34c-42db-a84c-bc1a9935b96a.pdf",
-   "category": "management_change",
-   "score": 60,
-   "tier": "notable",
-   "reason": "Change at the top",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "d000210f58b9",
-   "symbol": "SUNPHARMA",
-   "company": "Sun Pharma",
-   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-   "summary": "Newspaper Advertisements about transfer of equity shares and unclaimed dividends to the Investor Education and Protection Fund (IEPF)",
-   "date": "2026-12-02T17:17:14+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=89154307-fc56-4cc0-9b5f-5f66b7f3bf09.pdf",
-   "category": "unclassified",
-   "score": 5,
-   "tier": "routine",
-   "reason": "Routine compliance paperwork",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "b3af94c7f1ac",
-   "symbol": "POLYCAB",
-   "company": "Polycab India",
-   "title": "Announcement under Regulation 30 (LODR)-Newspaper Publication",
-   "summary": "Newspaper publication regarding notice to shareholders for transfer of equity shares of the company to Investor Education and Protection Fund (IEPF) account",
-   "date": "2026-12-02T15:03:00+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=b94f9147-0ea4-45b4-8238-b22ed836820e.pdf",
-   "category": "unclassified",
-   "score": 5,
-   "tier": "routine",
-   "reason": "Routine compliance paperwork",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "1b24a14368f0",
-   "symbol": "ADANIENT",
-   "company": "Adani Enterprises",
-   "title": "Intimation Under The SEBI (LODR) Regulations, 2015 As Amended ('SEBI Listing Regulations') In Relation To The Public Issue Of Non-Convertible Debentures",
-   "summary": "Adani Enterprises approves draft prospectus for public NCD issue up to ₹1,000 cr (₹500 cr base plus ₹500 cr oversubscription).",
-   "date": "2026-12-02T13:27:00+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5f1b90e0-741a-440c-ba1b-6ea7af61b8bd.pdf",
-   "category": "fund_raise",
-   "score": 25,
-   "tier": "routine",
-   "reason": "Capital raise / return · only a notice of a future event · has a disclosed ₹ value",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "c0c9b37dc0cb",
-   "symbol": "PIDILITIND",
-   "company": "Pidilite Industries",
-   "title": "Announcement under Regulation 30 (LODR)-Analyst / Investor Meet - Intimation",
-   "summary": "Pidilite schedules analyst/investor meetings: HSBC India Consumer Tour on Dec 9 and Goldman Sachs India Consumer Forum on Dec 11.",
-   "date": "2026-12-02T12:08:38+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=5f378711-c2f0-4b72-bbd7-2c7f4f0ce61f.pdf",
-   "category": "investor_meetings",
-   "score": 0,
-   "tier": "routine",
-   "reason": "Investor meeting / deck · only a notice of a future event",
-   "classifiedBy": "rules"
-  },
-  {
-   "id": "3180de70eca3",
-   "symbol": "LT",
-   "company": "Larsen & Toubro",
-   "title": "Announcement under Regulation 30 (LODR)-Award_of_Order_Receipt_of_Order",
-   "summary": "L&T wins major EPC order from BIAL for Bengaluru airport Terminal 2 Phase-II expansion.",
-   "date": "2026-12-02T11:21:15+05:30",
-   "url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=df685dca-beea-4fa6-b4c8-8925c505b758.pdf",
-   "category": "capex",
-   "score": 50,
-   "tier": "notable",
-   "reason": "Capacity / capex",
-   "classifiedBy": "rules"
   }
  ],
  "cost": [
@@ -9263,8 +9179,8 @@
   }
  ],
  "stats": {
-  "total": 18,
-  "byRules": 17,
-  "byLlm": 1
+  "total": 14,
+  "byRules": 12,
+  "byLlm": 2
  }
 }
